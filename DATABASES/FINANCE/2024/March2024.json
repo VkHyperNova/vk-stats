@@ -1,0 +1,692 @@
+[
+ {
+  "date": "05-03-2024",
+  "time": "14:49:39",
+  "comment": "oldbalance",
+  "value": -261.4499999999996
+ },
+ {
+  "date": "05-03-2024",
+  "time": "14:50:03",
+  "comment": "sotsiaal",
+  "value": 34.01
+ },
+ {
+  "date": "05-03-2024",
+  "time": "17:20:25",
+  "comment": "food",
+  "value": -8.3
+ },
+ {
+  "date": "06-03-2024",
+  "time": "11:54:48",
+  "comment": "pension",
+  "value": 539.4
+ },
+ {
+  "date": "06-03-2024",
+  "time": "11:56:12",
+  "comment": "arved",
+  "value": -19.24
+ },
+ {
+  "date": "06-03-2024",
+  "time": "11:57:30",
+  "comment": "arved",
+  "value": -37.59
+ },
+ {
+  "date": "06-03-2024",
+  "time": "11:58:55",
+  "comment": "arved",
+  "value": -23.89
+ },
+ {
+  "date": "06-03-2024",
+  "time": "12:02:08",
+  "comment": "arved",
+  "value": -19
+ },
+ {
+  "date": "06-03-2024",
+  "time": "20:06:38",
+  "comment": "vanematele",
+  "value": -1.95
+ },
+ {
+  "date": "06-03-2024",
+  "time": "20:06:43",
+  "comment": "e-smoke",
+  "value": -7.9
+ },
+ {
+  "date": "06-03-2024",
+  "time": "20:06:48",
+  "comment": "food",
+  "value": -12.99
+ },
+ {
+  "date": "07-03-2024",
+  "time": "17:53:48",
+  "comment": "saun",
+  "value": -5.8
+ },
+ {
+  "date": "07-03-2024",
+  "time": "17:53:56",
+  "comment": "vesi",
+  "value": -3.59
+ },
+ {
+  "date": "07-03-2024",
+  "time": "17:54:05",
+  "comment": "kassitoit",
+  "value": -1
+ },
+ {
+  "date": "08-03-2024",
+  "time": "12:15:10",
+  "comment": "arved",
+  "value": -187.86
+ },
+ {
+  "date": "08-03-2024",
+  "time": "17:58:13",
+  "comment": "e-smoke",
+  "value": -11.9
+ },
+ {
+  "date": "08-03-2024",
+  "time": "17:58:21",
+  "comment": "food",
+  "value": -12.55
+ },
+ {
+  "date": "09-03-2024",
+  "time": "21:46:13",
+  "comment": "kassitoit",
+  "value": -2.53
+ },
+ {
+  "date": "09-03-2024",
+  "time": "21:46:22",
+  "comment": "vanematele",
+  "value": -11
+ },
+ {
+  "date": "09-03-2024",
+  "time": "21:46:27",
+  "comment": "e-smoke",
+  "value": -7.9
+ },
+ {
+  "date": "09-03-2024",
+  "time": "21:46:32",
+  "comment": "food",
+  "value": -13.03
+ },
+ {
+  "date": "10-03-2024",
+  "time": "17:02:35",
+  "comment": "ema",
+  "value": 40
+ },
+ {
+  "date": "10-03-2024",
+  "time": "17:02:49",
+  "comment": "vanematele",
+  "value": -30
+ },
+ {
+  "date": "10-03-2024",
+  "time": "17:03:10",
+  "comment": "e-smoke",
+  "value": -14.79
+ },
+ {
+  "date": "10-03-2024",
+  "time": "17:03:20",
+  "comment": "saun",
+  "value": -6.3
+ },
+ {
+  "date": "10-03-2024",
+  "time": "17:03:29",
+  "comment": "food",
+  "value": -1.31
+ },
+ {
+  "date": "10-03-2024",
+  "time": "17:03:35",
+  "comment": "vesi",
+  "value": -3
+ },
+ {
+  "date": "11-03-2024",
+  "time": "14:15:01",
+  "comment": "tulumaks",
+  "value": 33.62
+ },
+ {
+  "date": "11-03-2024",
+  "time": "14:17:25",
+  "comment": "bolt",
+  "value": 86.65
+ },
+ {
+  "date": "11-03-2024",
+  "time": "14:17:41",
+  "comment": "wolt",
+  "value": 48.52
+ },
+ {
+  "date": "11-03-2024",
+  "time": "19:43:25",
+  "comment": "bensiin",
+  "value": -60.57
+ },
+ {
+  "date": "11-03-2024",
+  "time": "19:43:41",
+  "comment": "food",
+  "value": -15.45
+ },
+ {
+  "date": "11-03-2024",
+  "time": "19:43:46",
+  "comment": "food",
+  "value": -3.24
+ },
+ {
+  "date": "12-03-2024",
+  "time": "19:15:07",
+  "comment": "food",
+  "value": -2.79
+ },
+ {
+  "date": "12-03-2024",
+  "time": "19:15:14",
+  "comment": "kassitoit",
+  "value": -4.75
+ },
+ {
+  "date": "12-03-2024",
+  "time": "19:15:18",
+  "comment": "vesi",
+  "value": -3
+ },
+ {
+  "date": "13-03-2024",
+  "time": "20:48:38",
+  "comment": "food",
+  "value": -6
+ },
+ {
+  "date": "13-03-2024",
+  "time": "20:48:47",
+  "comment": "kassitoit",
+  "value": -2.7
+ },
+ {
+  "date": "14-03-2024",
+  "time": "18:44:26",
+  "comment": "e-smoke",
+  "value": -7.9
+ },
+ {
+  "date": "14-03-2024",
+  "time": "18:44:34",
+  "comment": "kassitoit",
+  "value": -3.98
+ },
+ {
+  "date": "14-03-2024",
+  "time": "18:44:38",
+  "comment": "saun",
+  "value": -5.8
+ },
+ {
+  "date": "14-03-2024",
+  "time": "18:44:44",
+  "comment": "food",
+  "value": -9.24
+ },
+ {
+  "date": "15-03-2024",
+  "time": "21:29:08",
+  "comment": "küünal",
+  "value": -1.59
+ },
+ {
+  "date": "15-03-2024",
+  "time": "21:29:15",
+  "comment": "carwash",
+  "value": -5
+ },
+ {
+  "date": "15-03-2024",
+  "time": "21:29:19",
+  "comment": "food",
+  "value": -7
+ },
+ {
+  "date": "16-03-2024",
+  "time": "21:30:30",
+  "comment": "e-smoke",
+  "value": -7.9
+ },
+ {
+  "date": "16-03-2024",
+  "time": "21:30:34",
+  "comment": "vesi",
+  "value": -2.8
+ },
+ {
+  "date": "16-03-2024",
+  "time": "21:30:41",
+  "comment": "food",
+  "value": -11.96
+ },
+ {
+  "date": "17-03-2024",
+  "time": "16:42:24",
+  "comment": "saun",
+  "value": -6.3
+ },
+ {
+  "date": "17-03-2024",
+  "time": "16:42:31",
+  "comment": "food",
+  "value": -5.43
+ },
+ {
+  "date": "18-03-2024",
+  "time": "13:08:36",
+  "comment": "bolt",
+  "value": 66.75
+ },
+ {
+  "date": "18-03-2024",
+  "time": "19:29:56",
+  "comment": "wolt",
+  "value": 83.78
+ },
+ {
+  "date": "18-03-2024",
+  "time": "19:30:02",
+  "comment": "weed",
+  "value": -20
+ },
+ {
+  "date": "18-03-2024",
+  "time": "19:30:14",
+  "comment": "bensiin",
+  "value": -57.96
+ },
+ {
+  "date": "18-03-2024",
+  "time": "19:30:22",
+  "comment": "food",
+  "value": -11.58
+ },
+ {
+  "date": "19-03-2024",
+  "time": "22:38:43",
+  "comment": "e-smoke",
+  "value": -7.9
+ },
+ {
+  "date": "19-03-2024",
+  "time": "22:38:57",
+  "comment": "food",
+  "value": -10.16
+ },
+ {
+  "date": "20-03-2024",
+  "time": "17:27:37",
+  "comment": "weed",
+  "value": -20
+ },
+ {
+  "date": "20-03-2024",
+  "time": "17:27:45",
+  "comment": "e-smoke",
+  "value": -9.99
+ },
+ {
+  "date": "20-03-2024",
+  "time": "17:27:50",
+  "comment": "vesi",
+  "value": -5.53
+ },
+ {
+  "date": "20-03-2024",
+  "time": "17:27:55",
+  "comment": "food",
+  "value": -5.83
+ },
+ {
+  "date": "21-03-2024",
+  "time": "18:31:12",
+  "comment": "saun",
+  "value": -5.8
+ },
+ {
+  "date": "21-03-2024",
+  "time": "18:31:24",
+  "comment": "food",
+  "value": -7.95
+ },
+ {
+  "date": "22-03-2024",
+  "time": "20:33:52",
+  "comment": "ema",
+  "value": 30
+ },
+ {
+  "date": "22-03-2024",
+  "time": "20:34:03",
+  "comment": "vanematele",
+  "value": -14.15
+ },
+ {
+  "date": "22-03-2024",
+  "time": "20:34:19",
+  "comment": "weed",
+  "value": -20
+ },
+ {
+  "date": "22-03-2024",
+  "time": "20:34:25",
+  "comment": "food",
+  "value": -13.38
+ },
+ {
+  "date": "23-03-2024",
+  "time": "18:38:13",
+  "comment": "e-smoke",
+  "value": -9.99
+ },
+ {
+  "date": "23-03-2024",
+  "time": "18:38:19",
+  "comment": "vesi",
+  "value": -2.43
+ },
+ {
+  "date": "23-03-2024",
+  "time": "18:38:25",
+  "comment": "food",
+  "value": -1.6
+ },
+ {
+  "date": "24-03-2024",
+  "time": "16:44:27",
+  "comment": "saun",
+  "value": -6.3
+ },
+ {
+  "date": "24-03-2024",
+  "time": "16:44:42",
+  "comment": "vesi",
+  "value": -0.45
+ },
+ {
+  "date": "24-03-2024",
+  "time": "16:44:58",
+  "comment": "food",
+  "value": -3.46
+ },
+ {
+  "date": "25-03-2024",
+  "time": "12:24:57",
+  "comment": "bolt",
+  "value": 10.91
+ },
+ {
+  "date": "25-03-2024",
+  "time": "21:47:33",
+  "comment": "e-smoke",
+  "value": -13.99
+ },
+ {
+  "date": "25-03-2024",
+  "time": "21:47:40",
+  "comment": "food",
+  "value": -15.75
+ },
+ {
+  "date": "26-03-2024",
+  "time": "13:06:19",
+  "comment": "wolt",
+  "value": 57.06
+ },
+ {
+  "date": "26-03-2024",
+  "time": "20:12:33",
+  "comment": "weed",
+  "value": -20
+ },
+ {
+  "date": "26-03-2024",
+  "time": "20:12:39",
+  "comment": "food",
+  "value": -11.75
+ },
+ {
+  "date": "27-03-2024",
+  "time": "21:11:09",
+  "comment": "kassitoit",
+  "value": -5.58
+ },
+ {
+  "date": "27-03-2024",
+  "time": "21:11:17",
+  "comment": "e-smoke",
+  "value": -7.9
+ },
+ {
+  "date": "27-03-2024",
+  "time": "21:11:40",
+  "comment": "food",
+  "value": -6.18
+ },
+ {
+  "date": "27-03-2024",
+  "time": "21:11:46",
+  "comment": "food",
+  "value": -6.44
+ },
+ {
+  "date": "28-03-2024",
+  "time": "18:49:33",
+  "comment": "saun",
+  "value": -5.8
+ },
+ {
+  "date": "28-03-2024",
+  "time": "18:49:49",
+  "comment": "vesi",
+  "value": -3
+ },
+ {
+  "date": "28-03-2024",
+  "time": "18:50:01",
+  "comment": "food",
+  "value": -4.14
+ },
+ {
+  "date": "29-03-2024",
+  "time": "15:59:30",
+  "comment": "ema",
+  "value": 10
+ },
+ {
+  "date": "29-03-2024",
+  "time": "21:31:33",
+  "comment": "vesi",
+  "value": -3
+ },
+ {
+  "date": "29-03-2024",
+  "time": "21:31:45",
+  "comment": "food",
+  "value": -4
+ },
+ {
+  "date": "29-03-2024",
+  "time": "21:32:02",
+  "comment": "vein",
+  "value": -4
+ },
+ {
+  "date": "29-03-2024",
+  "time": "21:32:37",
+  "comment": "vanematele",
+  "value": -9
+ },
+ {
+  "date": "29-03-2024",
+  "time": "21:32:43",
+  "comment": "kassitoit",
+  "value": -2.41
+ },
+ {
+  "date": "29-03-2024",
+  "time": "21:32:49",
+  "comment": "bensiin",
+  "value": -20
+ },
+ {
+  "date": "29-03-2024",
+  "time": "21:32:56",
+  "comment": "kindlustus",
+  "value": -7.03
+ },
+ {
+  "date": "30-03-2024",
+  "time": "16:54:29",
+  "comment": "ema",
+  "value": 30
+ },
+ {
+  "date": "30-03-2024",
+  "time": "16:54:40",
+  "comment": "e-smoke",
+  "value": -11.9
+ },
+ {
+  "date": "30-03-2024",
+  "time": "16:54:58",
+  "comment": "vanematele",
+  "value": -16.37
+ },
+ {
+  "date": "30-03-2024",
+  "time": "16:55:03",
+  "comment": "saun",
+  "value": -6.3
+ },
+ {
+  "date": "30-03-2024",
+  "time": "16:55:11",
+  "comment": "food",
+  "value": -8.21
+ },
+ {
+  "date": "31-03-2024",
+  "time": "21:57:46",
+  "comment": "vesi",
+  "value": -0.35
+ },
+ {
+  "date": "31-03-2024",
+  "time": "21:57:52",
+  "comment": "kassitoit",
+  "value": -2.4
+ },
+ {
+  "date": "31-03-2024",
+  "time": "21:58:00",
+  "comment": "food",
+  "value": -19.11
+ },
+ {
+  "date": "01-04-2024",
+  "time": "20:00:05",
+  "comment": "e-smoke",
+  "value": -7.9
+ },
+ {
+  "date": "01-04-2024",
+  "time": "20:00:09",
+  "comment": "lilled",
+  "value": -8
+ },
+ {
+  "date": "01-04-2024",
+  "time": "20:00:41",
+  "comment": "vesi",
+  "value": -0.46
+ },
+ {
+  "date": "01-04-2024",
+  "time": "20:00:47",
+  "comment": "bensiin",
+  "value": -20.66
+ },
+ {
+  "date": "01-04-2024",
+  "time": "20:00:51",
+  "comment": "weed",
+  "value": -20
+ },
+ {
+  "date": "01-04-2024",
+  "time": "20:01:16",
+  "comment": "food",
+  "value": -8.8
+ },
+ {
+  "date": "02-04-2024",
+  "time": "13:13:06",
+  "comment": "wolt",
+  "value": 195.02
+ },
+ {
+  "date": "02-04-2024",
+  "time": "17:40:41",
+  "comment": "food",
+  "value": -15.57
+ },
+ {
+  "date": "03-04-2024",
+  "time": "15:06:10",
+  "comment": "e-smoke",
+  "value": -13.99
+ },
+ {
+  "date": "03-04-2024",
+  "time": "15:06:22",
+  "comment": "food",
+  "value": -4.35
+ },
+ {
+  "date": "04-04-2024",
+  "time": "17:53:57",
+  "comment": "saun",
+  "value": -5.8
+ },
+ {
+  "date": "04-04-2024",
+  "time": "17:54:05",
+  "comment": "food",
+  "value": -7.61
+ },
+ {
+  "date": "04-04-2024",
+  "time": "17:54:11",
+  "comment": "food",
+  "value": -22.23
+ }
+]

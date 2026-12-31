@@ -1,0 +1,3272 @@
+[
+  {
+    "time": "2026-10-17T19:37:05.544648834+03:00",
+    "food": "Kuumsuitsutatud Atlandi Lõhe",
+    "grams": 538
+  },
+  {
+    "time": "2026-10-17T20:12:25.575097508+03:00",
+    "food": "Marineeritud Kapsas (Dimdini)",
+    "grams": 350
+  },
+  {
+    "time": "2026-10-17T20:12:25.575097508+03:00",
+    "food": "Ploom",
+    "grams": 670
+  },
+  {
+    "time": "2026-10-17T20:12:25.575097508+03:00",
+    "food": "Banana",
+    "grams": 474
+  },
+  {
+    "time": "2026-10-18T19:22:01.478685022+03:00",
+    "food": "Arbuus",
+    "grams": 2667
+  },
+  {
+    "time": "2026-10-18T19:50:19.610280649+03:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 109
+  },
+  {
+    "time": "2026-10-18T19:50:34.699423782+03:00",
+    "food": "Atlantic Salmon",
+    "grams": 200
+  },
+  {
+    "time": "2026-10-18T19:50:59.922784815+03:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 900
+  },
+  {
+    "time": "2026-10-18T22:25:01.340019135+03:00",
+    "food": "Mandariin",
+    "grams": 617
+  },
+  {
+    "time": "2026-10-18T23:11:07.697512996+03:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-10-18T23:11:27.073610517+03:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 56
+  },
+  {
+    "time": "2026-10-19T19:00:00.985913775+03:00",
+    "food": "Arbuus",
+    "grams": 2345
+  },
+  {
+    "time": "2026-10-19T20:04:53.975521371+03:00",
+    "food": "Korean Salad (Dimdini)",
+    "grams": 380
+  },
+  {
+    "time": "2026-10-19T20:05:14.360668564+03:00",
+    "food": "Marineeritud Kapsas (Dimdini)",
+    "grams": 350
+  },
+  {
+    "time": "2026-10-19T20:05:26.910808421+03:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-10-19T20:05:42.420703885+03:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 107
+  },
+  {
+    "time": "2026-10-19T22:09:46.583233528+03:00",
+    "food": "Pirn",
+    "grams": 278
+  },
+  {
+    "time": "2026-10-19T22:16:07.840593565+03:00",
+    "food": "Punane Viinamari",
+    "grams": 500
+  },
+  {
+    "time": "2026-10-20T17:31:32.961380783+03:00",
+    "food": "Walnuts",
+    "grams": 10
+  },
+  {
+    "time": "2026-10-20T17:32:39.365485422+03:00",
+    "food": "Almonds",
+    "grams": 10
+  },
+  {
+    "time": "2026-10-20T17:33:46.727334263+03:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 778
+  },
+  {
+    "time": "2026-10-20T17:34:00.071661801+03:00",
+    "food": "Pirn",
+    "grams": 647
+  },
+  {
+    "time": "2026-10-20T17:39:09.463985998+03:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 106
+  },
+  {
+    "time": "2026-10-20T17:39:17.138282827+03:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-10-20T17:39:27.294864126+03:00",
+    "food": "Marineeritud Kapsas (Dimdini)",
+    "grams": 350
+  },
+  {
+    "time": "2026-10-20T18:09:14.086230599+03:00",
+    "food": "Keefir (Gefilus)",
+    "grams": 406
+  },
+  {
+    "time": "2026-10-20T23:52:50.339948301+03:00",
+    "food": "Banana",
+    "grams": 386
+  },
+  {
+    "time": "2026-10-21T19:24:19.291984399+03:00",
+    "food": "Kartul",
+    "grams": 534
+  },
+  {
+    "time": "2026-10-21T19:24:47.853746766+03:00",
+    "food": "Peet",
+    "grams": 500
+  },
+  {
+    "time": "2026-10-21T19:24:55.487389383+03:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-10-21T19:29:14.353154057+03:00",
+    "food": "Heeringas (Vici)",
+    "grams": 330
+  },
+  {
+    "time": "2026-10-21T19:43:49.274209742+03:00",
+    "food": "Kreeka Stiilis Yogurt (COOP)",
+    "grams": 236
+  },
+  {
+    "time": "2026-10-21T22:53:05.766905147+03:00",
+    "food": "Banana",
+    "grams": 325
+  },
+  {
+    "time": "2026-10-21T22:53:14.676948524+03:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 576
+  },
+  {
+    "time": "2026-10-22T01:05:52.547335307+03:00",
+    "food": "Almonds",
+    "grams": 15
+  },
+  {
+    "time": "2026-10-22T01:06:01.771399658+03:00",
+    "food": "Walnuts",
+    "grams": 16
+  },
+  {
+    "time": "2026-10-22T19:04:14.995168598+03:00",
+    "food": "Arbuus",
+    "grams": 2359
+  },
+  {
+    "time": "2026-10-22T20:00:54.134306344+03:00",
+    "food": "Kuumsuitsutatud Atlandi Lõhe",
+    "grams": 373
+  },
+  {
+    "time": "2026-10-22T21:14:16.964059453+03:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 566
+  },
+  {
+    "time": "2026-10-22T21:14:29.938018895+03:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 107
+  },
+  {
+    "time": "2026-10-22T21:14:47.199484304+03:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-10-22T22:04:51.639252541+03:00",
+    "food": "Magnum Mini Almond",
+    "grams": 265.8
+  },
+  {
+    "time": "2026-10-23T18:32:44.034761936+03:00",
+    "food": "Almonds",
+    "grams": 10
+  },
+  {
+    "time": "2026-10-23T18:32:50.339089335+03:00",
+    "food": "Walnuts",
+    "grams": 11
+  },
+  {
+    "time": "2026-10-23T18:33:00.391192365+03:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 555
+  },
+  {
+    "time": "2026-10-23T19:11:12.190260429+03:00",
+    "food": "Arbuus",
+    "grams": 2629
+  },
+  {
+    "time": "2026-10-23T19:33:29.967196961+03:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 114
+  },
+  {
+    "time": "2026-10-23T19:36:35.230536588+03:00",
+    "food": "Merluus",
+    "grams": 430
+  },
+  {
+    "time": "2026-10-23T20:12:50.957839608+03:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 541
+  },
+  {
+    "time": "2026-10-23T23:45:08.553695155+03:00",
+    "food": "Dark Chocolate (Pergale)",
+    "grams": 85
+  },
+  {
+    "time": "2026-10-23T23:45:25.376235585+03:00",
+    "food": "Dark Chocolate (Pergale)",
+    "grams": 85
+  },
+  {
+    "time": "2026-10-24T00:11:00.388456116+03:00",
+    "food": "Magnum Mini Almond",
+    "grams": 265.8
+  },
+  {
+    "time": "2026-10-24T01:50:31.829263221+03:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 113
+  },
+  {
+    "time": "2026-10-24T01:50:40.149936848+03:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-10-24T18:18:46.783688105+03:00",
+    "food": "Merluus",
+    "grams": 332
+  },
+  {
+    "time": "2026-10-24T18:18:55.665209615+03:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-10-24T18:19:07.713643781+03:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 473
+  },
+  {
+    "time": "2026-10-24T19:05:18.643368586+03:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 57
+  },
+  {
+    "time": "2026-10-24T19:05:58.527284485+03:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 149
+  },
+  {
+    "time": "2026-10-24T19:07:42.976759156+03:00",
+    "food": "Õrnas soolas forell (SaareKala)",
+    "grams": 200
+  },
+  {
+    "time": "2026-10-24T21:44:40.894335104+03:00",
+    "food": "Dark Chocolate (COOP)",
+    "grams": 200
+  },
+  {
+    "time": "2026-10-24T21:59:04.230795256+03:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-10-24T18:17:37.326102509+02:00",
+    "food": "Hele viinamari",
+    "grams": 500
+  },
+  {
+    "time": "2026-10-25T02:18:08.408926737+03:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-10-25T02:18:13.763521692+03:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-10-25T13:18:24.281376169+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 31
+  },
+  {
+    "time": "2026-10-25T18:47:09.111923421+02:00",
+    "food": "Kartul",
+    "grams": 456
+  },
+  {
+    "time": "2026-10-25T18:47:16.023105624+02:00",
+    "food": "Peet",
+    "grams": 500
+  },
+  {
+    "time": "2026-10-25T18:49:37.51443462+02:00",
+    "food": "Kreeka Stiilis Yogurt (COOP)",
+    "grams": 321
+  },
+  {
+    "time": "2026-10-25T18:49:46.941847903+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 318
+  },
+  {
+    "time": "2026-10-25T18:50:04.441455486+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 113
+  },
+  {
+    "time": "2026-10-25T18:50:15.143165188+02:00",
+    "food": "Arbuus",
+    "grams": 2175
+  },
+  {
+    "time": "2026-10-25T20:34:38.180904621+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-10-28T18:36:40.86379563+02:00",
+    "food": "Arbuus",
+    "grams": 2003
+  },
+  {
+    "time": "2026-10-28T19:18:51.273079305+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-10-28T19:19:08.67779663+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 56
+  },
+  {
+    "time": "2026-10-28T19:19:29.627200173+02:00",
+    "food": "Merluus",
+    "grams": 312
+  },
+  {
+    "time": "2026-10-28T19:19:38.37084319+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 237
+  },
+  {
+    "time": "2026-10-29T10:46:03.277365414+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 112
+  },
+  {
+    "time": "2026-10-29T10:46:22.888357472+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-10-29T10:46:33.300632532+02:00",
+    "food": "Banana",
+    "grams": 396
+  },
+  {
+    "time": "2026-10-29T18:07:36.676249362+02:00",
+    "food": "Arbuus",
+    "grams": 1270
+  },
+  {
+    "time": "2026-10-29T18:52:11.76580287+02:00",
+    "food": "Kartul",
+    "grams": 644
+  },
+  {
+    "time": "2026-10-29T18:52:33.904411605+02:00",
+    "food": "Külmsuitsu forell (SaareKala)",
+    "grams": 350
+  },
+  {
+    "time": "2026-10-29T18:52:48.208608899+02:00",
+    "food": "Lightly salted salmon (Vici)",
+    "grams": 160
+  },
+  {
+    "time": "2026-10-29T18:52:58.645191716+02:00",
+    "food": "Peet",
+    "grams": 500
+  },
+  {
+    "time": "2026-10-29T18:53:10.955606039+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-10-29T18:53:18.391653486+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 112
+  },
+  {
+    "time": "2026-10-29T21:12:39.840403285+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 165
+  },
+  {
+    "time": "2026-10-29T21:12:49.589940017+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-10-29T22:48:47.362646318+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 497
+  },
+  {
+    "time": "2026-10-30T18:32:29.825327426+02:00",
+    "food": "Värskesoola kurk (Maxima)",
+    "grams": 300
+  },
+  {
+    "time": "2026-10-30T18:32:56.240283955+02:00",
+    "food": "Kartul",
+    "grams": 600
+  },
+  {
+    "time": "2026-10-30T18:33:03.774311306+02:00",
+    "food": "Peet",
+    "grams": 500
+  },
+  {
+    "time": "2026-10-30T18:33:13.905909228+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 311
+  },
+  {
+    "time": "2026-10-30T18:33:21.821565491+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-10-30T18:33:27.564664873+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 111
+  },
+  {
+    "time": "2026-10-30T18:33:34.412820243+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-10-31T02:18:53.73455777+02:00",
+    "food": "Hele viinamari",
+    "grams": 500
+  },
+  {
+    "time": "2026-10-31T02:40:34.214703191+02:00",
+    "food": "Banana",
+    "grams": 430
+  },
+  {
+    "time": "2026-10-31T14:09:54.64805822+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-10-31T14:10:11.34196337+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-10-31T14:10:20.37202901+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 50
+  },
+  {
+    "time": "2026-10-31T19:13:06.561691683+02:00",
+    "food": "Almonds",
+    "grams": 20
+  },
+  {
+    "time": "2026-10-31T19:13:19.772889378+02:00",
+    "food": "Walnuts",
+    "grams": 21
+  },
+  {
+    "time": "2026-10-31T19:13:31.276593976+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 30
+  },
+  {
+    "time": "2026-10-31T19:52:46.719463681+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 56
+  },
+  {
+    "time": "2026-10-31T19:52:58.237878444+02:00",
+    "food": "Merluus",
+    "grams": 298
+  },
+  {
+    "time": "2026-10-31T19:53:05.027536291+02:00",
+    "food": "White Beans (Coros)",
+    "grams": 400
+  },
+  {
+    "time": "2026-10-31T22:18:44.24482869+02:00",
+    "food": "Mandariin",
+    "grams": 801
+  },
+  {
+    "time": "2026-11-01T00:12:50.341614987+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-01T00:13:01.257035578+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 56
+  },
+  {
+    "time": "2026-11-01T01:18:40.400177689+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-01T01:18:45.597915983+02:00",
+    "food": "Banana",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-01T02:23:34.602027386+02:00",
+    "food": "White Beans (Coros)",
+    "grams": 400
+  },
+  {
+    "time": "2026-11-01T19:04:07.071744383+02:00",
+    "food": "Kuumsuitsutatud Atlandi Lõhe",
+    "grams": 281
+  },
+  {
+    "time": "2026-11-01T19:07:16.00736153+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-11-01T19:21:22.823155159+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 328
+  },
+  {
+    "time": "2026-11-01T19:21:41.052838674+02:00",
+    "food": "Garlic kartul (Aviko)",
+    "grams": 700
+  },
+  {
+    "time": "2026-11-01T20:01:01.765124366+02:00",
+    "food": "Magnum Mini Almond",
+    "grams": 265.8
+  },
+  {
+    "time": "2026-11-02T18:30:50.754082744+02:00",
+    "food": "Almonds",
+    "grams": 11
+  },
+  {
+    "time": "2026-11-02T18:30:54.783266974+02:00",
+    "food": "Walnuts",
+    "grams": 11
+  },
+  {
+    "time": "2026-11-02T18:31:03.282013565+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 20
+  },
+  {
+    "time": "2026-11-02T18:31:12.024400262+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-02T18:53:38.06571981+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-11-02T18:53:48.865289264+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 110
+  },
+  {
+    "time": "2026-11-02T18:54:05.567548219+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 690
+  },
+  {
+    "time": "2026-11-02T21:41:04.543248949+02:00",
+    "food": "Dark Chocolate (Pergale)",
+    "grams": 85
+  },
+  {
+    "time": "2026-11-02T21:41:10.889595311+02:00",
+    "food": "Dark Chocolate (Pergale)",
+    "grams": 85
+  },
+  {
+    "time": "2026-11-02T22:05:03.587926245+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-11-02T22:05:11.700974503+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-03T18:24:58.751533983+02:00",
+    "food": "Almonds",
+    "grams": 11
+  },
+  {
+    "time": "2026-11-03T18:25:06.722544891+02:00",
+    "food": "Walnuts",
+    "grams": 13
+  },
+  {
+    "time": "2026-11-03T18:25:12.846753592+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 20
+  },
+  {
+    "time": "2026-11-03T18:25:24.834404732+02:00",
+    "food": "Kartul",
+    "grams": 557
+  },
+  {
+    "time": "2026-11-03T18:25:45.59994357+02:00",
+    "food": "Peet",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-03T18:25:56.983404779+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-11-03T18:26:02.460394821+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-11-03T18:26:08.866063293+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 214
+  },
+  {
+    "time": "2026-11-03T19:05:37.402956916+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-03T19:05:41.594976013+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-11-03T21:57:26.013442062+02:00",
+    "food": "Hele viinamari",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-03T22:31:40.757431392+02:00",
+    "food": "Marineeritud kurk (Extra)",
+    "grams": 460
+  },
+  {
+    "time": "2026-11-03T23:32:46.860533468+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-11-03T23:32:51.834683789+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-04T17:33:28.370847806+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 52
+  },
+  {
+    "time": "2026-11-04T17:33:33.282748716+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-04T17:35:37.656218143+02:00",
+    "food": "Kuumsuitsu heeringas (Maxima)",
+    "grams": 400
+  },
+  {
+    "time": "2026-11-04T17:51:34.304039585+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 144
+  },
+  {
+    "time": "2026-11-04T19:06:25.085451004+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-11-04T19:06:29.757012659+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-04T19:24:05.808033841+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 756
+  },
+  {
+    "time": "2026-11-04T22:03:56.529526406+02:00",
+    "food": "Kalev bitter87",
+    "grams": 20
+  },
+  {
+    "time": "2026-11-04T22:04:14.764806758+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-05T18:26:01.576226101+02:00",
+    "food": "Friikartul (Kullakesed)",
+    "grams": 600
+  },
+  {
+    "time": "2026-11-05T18:26:11.467918573+02:00",
+    "food": "Grillviiner juustuga (Rakkvere)",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-05T18:27:38.347948916+02:00",
+    "food": "Terav ketsup (Baltika)",
+    "grams": 95
+  },
+  {
+    "time": "2026-11-05T18:27:48.601598635+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-11-05T18:27:54.121929312+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 53
+  },
+  {
+    "time": "2026-11-05T18:28:06.474058554+02:00",
+    "food": "Värskekapsasalat (Dimdini)",
+    "grams": 400
+  },
+  {
+    "time": "2026-11-05T18:28:18.816407501+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 250
+  },
+  {
+    "time": "2026-11-05T19:45:19.681919323+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-05T21:27:48.154359878+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-06T19:56:50.790075697+02:00",
+    "food": "Keefir (Gefilus)",
+    "grams": 316
+  },
+  {
+    "time": "2026-11-06T19:57:01.466665581+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 900
+  },
+  {
+    "time": "2026-11-06T19:57:11.014722327+02:00",
+    "food": "Hele viinamari",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-06T23:35:22.214648544+02:00",
+    "food": "Banana",
+    "grams": 317
+  },
+  {
+    "time": "2026-11-06T23:35:33.054611118+02:00",
+    "food": "Hele viinamari",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-07T01:28:36.27188836+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 568
+  },
+  {
+    "time": "2026-11-07T17:54:07.981997316+02:00",
+    "food": "Garlic kartul (Aviko)",
+    "grams": 600
+  },
+  {
+    "time": "2026-11-07T17:54:21.07404108+02:00",
+    "food": "Värskekapsasalat (Dimdini)",
+    "grams": 400
+  },
+  {
+    "time": "2026-11-07T17:54:37.906100323+02:00",
+    "food": "Terav ketsup (Baltika)",
+    "grams": 72
+  },
+  {
+    "time": "2026-11-07T17:54:45.319588565+02:00",
+    "food": "RakverePihvid",
+    "grams": 400
+  },
+  {
+    "time": "2026-11-07T17:54:51.664602535+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 106
+  },
+  {
+    "time": "2026-11-07T17:54:56.118361673+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-07T23:02:44.449622048+02:00",
+    "food": "Magnum Mini Almond",
+    "grams": 265.8
+  },
+  {
+    "time": "2026-11-07T23:21:35.402253145+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-08T02:11:56.140395046+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 388
+  },
+  {
+    "time": "2026-11-08T21:11:54.862226671+02:00",
+    "food": "Garlic kartul (Aviko)",
+    "grams": 600
+  },
+  {
+    "time": "2026-11-08T21:12:05.234107055+02:00",
+    "food": "Toorvorstid (Pühajärve)",
+    "grams": 400
+  },
+  {
+    "time": "2026-11-08T21:12:15.286213945+02:00",
+    "food": "Kimchi (Dimdini)",
+    "grams": 250
+  },
+  {
+    "time": "2026-11-08T21:12:26.225796431+02:00",
+    "food": "Terav ketsup (Baltika)",
+    "grams": 31
+  },
+  {
+    "time": "2026-11-08T21:12:35.932839994+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 52
+  },
+  {
+    "time": "2026-11-08T21:12:42.498430264+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-08T21:43:11.22436009+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-08T22:14:53.979196097+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 368
+  },
+  {
+    "time": "2026-11-09T19:29:06.816646807+02:00",
+    "food": "Kartul",
+    "grams": 330
+  },
+  {
+    "time": "2026-11-09T19:29:12.983497942+02:00",
+    "food": "Peet",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-09T19:29:52.015537273+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-11-09T19:31:52.728224244+02:00",
+    "food": "Munad",
+    "grams": 230
+  },
+  {
+    "time": "2026-11-09T19:31:59.940379325+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 56
+  },
+  {
+    "time": "2026-11-09T19:32:31.034726258+02:00",
+    "food": "Õrnas soolas forell (SaareKala)",
+    "grams": 200
+  },
+  {
+    "time": "2026-11-09T21:00:01.708866613+02:00",
+    "food": "Banana",
+    "grams": 716
+  },
+  {
+    "time": "2026-11-10T19:20:00.546088261+02:00",
+    "food": "Kartul",
+    "grams": 476
+  },
+  {
+    "time": "2026-11-10T19:20:08.705077986+02:00",
+    "food": "Peet",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-10T19:20:18.91844882+02:00",
+    "food": "Marineeritud seened (COOP)",
+    "grams": 320
+  },
+  {
+    "time": "2026-11-10T19:20:27.180071007+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 52
+  },
+  {
+    "time": "2026-11-10T19:20:40.172316757+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-11-10T19:24:10.796935283+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 301
+  },
+  {
+    "time": "2026-11-10T20:32:56.59531649+02:00",
+    "food": "Hapukapsas klassikaline",
+    "grams": 256
+  },
+  {
+    "time": "2026-11-10T21:38:13.578099142+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 574
+  },
+  {
+    "time": "2026-11-11T19:01:43.600993001+02:00",
+    "food": "Kartul",
+    "grams": 519
+  },
+  {
+    "time": "2026-11-11T19:01:58.469557166+02:00",
+    "food": "Peet",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-11T19:02:07.291757435+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-11-11T19:02:16.499158624+02:00",
+    "food": "Marineeritud seened (COOP)",
+    "grams": 320
+  },
+  {
+    "time": "2026-11-11T19:02:29.5103605+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-11-11T19:02:39.622626758+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 330
+  },
+  {
+    "time": "2026-11-11T19:02:49.675591919+02:00",
+    "food": "Hapukapsas klassikaline",
+    "grams": 556
+  },
+  {
+    "time": "2026-11-11T23:01:04.621901804+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 570
+  },
+  {
+    "time": "2026-11-12T01:54:44.798039322+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 552
+  },
+  {
+    "time": "2026-11-12T19:17:28.828109247+02:00",
+    "food": "Arbuus",
+    "grams": 493
+  },
+  {
+    "time": "2026-11-12T19:17:36.949886931+02:00",
+    "food": "Munad",
+    "grams": 340
+  },
+  {
+    "time": "2026-11-12T19:17:52.48046447+02:00",
+    "food": "Merluus",
+    "grams": 338
+  },
+  {
+    "time": "2026-11-12T19:18:00.278107507+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 900
+  },
+  {
+    "time": "2026-11-12T19:18:10.610861216+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 56
+  },
+  {
+    "time": "2026-11-12T19:18:15.364481464+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-11-12T19:18:21.46716508+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-11-13T21:44:59.581275294+02:00",
+    "food": "Garlic kartul (Aviko)",
+    "grams": 600
+  },
+  {
+    "time": "2026-11-13T21:45:07.24235288+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-11-13T21:45:20.73755317+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-13T21:45:29.598322807+02:00",
+    "food": "Toorvorstid (Pühajärve)",
+    "grams": 400
+  },
+  {
+    "time": "2026-11-13T21:45:39.530291261+02:00",
+    "food": "Kapsasalat tilliga",
+    "grams": 200
+  },
+  {
+    "time": "2026-11-13T21:45:49.704335275+02:00",
+    "food": "Terav ketsup (Baltika)",
+    "grams": 82
+  },
+  {
+    "time": "2026-11-13T21:45:56.294685293+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-13T21:46:02.677329339+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-13T21:46:27.089927349+02:00",
+    "food": "RedWine",
+    "grams": 1000
+  },
+  {
+    "time": "2026-11-13T22:59:22.377442204+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 105
+  },
+  {
+    "time": "2026-11-13T22:59:32.733841885+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-11-14T18:34:52.849868967+02:00",
+    "food": "Garlic kartul (Aviko)",
+    "grams": 600
+  },
+  {
+    "time": "2026-11-14T18:35:01.693403289+02:00",
+    "food": "Kodune kartulisalat (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-14T18:35:15.774236252+02:00",
+    "food": "Suitsuvorst (Maka\u0026Moorits)",
+    "grams": 170
+  },
+  {
+    "time": "2026-11-14T18:35:23.87238462+02:00",
+    "food": "Grillviiner juustuga (Rakkvere)",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-14T18:35:29.794862985+02:00",
+    "food": "Terav ketsup (Baltika)",
+    "grams": 70
+  },
+  {
+    "time": "2026-11-14T18:35:39.724395878+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-14T22:43:41.261792777+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-14T23:58:56.558008741+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-15T18:04:21.190139565+02:00",
+    "food": "Arbuus",
+    "grams": 1437
+  },
+  {
+    "time": "2026-11-15T18:04:28.341894702+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 111
+  },
+  {
+    "time": "2026-11-15T18:04:37.587637189+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-11-15T18:04:57.350621081+02:00",
+    "food": "Keefir (Gefilus)",
+    "grams": 493
+  },
+  {
+    "time": "2026-11-15T18:05:08.309765207+02:00",
+    "food": "Merluus",
+    "grams": 370
+  },
+  {
+    "time": "2026-11-15T18:05:16.145813072+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 459
+  },
+  {
+    "time": "2026-11-15T21:19:55.993229326+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 561
+  },
+  {
+    "time": "2026-11-16T19:39:07.528126699+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 428
+  },
+  {
+    "time": "2026-11-16T19:39:19.145419463+02:00",
+    "food": "Värskesoola kurk (Maxima)",
+    "grams": 212
+  },
+  {
+    "time": "2026-11-16T19:39:30.124247376+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 179
+  },
+  {
+    "time": "2026-11-16T19:39:39.4097056+02:00",
+    "food": "Merluus",
+    "grams": 350
+  },
+  {
+    "time": "2026-11-16T19:39:51.698066392+02:00",
+    "food": "Keefir (Gefilus)",
+    "grams": 418
+  },
+  {
+    "time": "2026-11-16T19:39:55.124403168+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-11-17T16:17:25.700277215+02:00",
+    "food": "Kartul",
+    "grams": 499
+  },
+  {
+    "time": "2026-11-17T16:17:33.918839329+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-11-17T16:17:40.022714763+02:00",
+    "food": "Peet",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-17T16:17:56.14139095+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-11-17T16:18:09.818617707+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 366
+  },
+  {
+    "time": "2026-11-17T23:36:33.100299814+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-18T01:11:12.843237746+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-18T20:01:00.181363996+02:00",
+    "food": "Kiwi",
+    "grams": 179
+  },
+  {
+    "time": "2026-11-18T20:02:06.169100671+02:00",
+    "food": "ChiaSeeds",
+    "grams": 5
+  },
+  {
+    "time": "2026-11-18T20:04:42.777916781+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 10
+  },
+  {
+    "time": "2026-11-18T20:08:20.373464671+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 20
+  },
+  {
+    "time": "2026-11-18T21:14:09.084022762+02:00",
+    "food": "Kartul",
+    "grams": 522
+  },
+  {
+    "time": "2026-11-18T21:14:14.830261807+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-11-18T21:14:21.900770993+02:00",
+    "food": "Peet",
+    "grams": 350
+  },
+  {
+    "time": "2026-11-18T21:14:29.654520448+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 404
+  },
+  {
+    "time": "2026-11-18T21:14:34.7705506+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-11-18T21:14:41.862960082+02:00",
+    "food": "Brown Beans (WellDone)",
+    "grams": 400
+  },
+  {
+    "time": "2026-11-18T23:05:02.12584467+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 587
+  },
+  {
+    "time": "2026-11-19T01:06:08.188475737+02:00",
+    "food": "Almonds",
+    "grams": 20
+  },
+  {
+    "time": "2026-11-19T01:06:13.363753208+02:00",
+    "food": "Walnuts",
+    "grams": 20
+  },
+  {
+    "time": "2026-11-19T01:31:16.599960975+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-11-19T01:31:22.318816803+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-19T03:43:01.106742267+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-19T03:43:06.82896514+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-11-19T19:12:10.23933553+02:00",
+    "food": "ChiaSeeds",
+    "grams": 10
+  },
+  {
+    "time": "2026-11-19T19:12:16.843122857+02:00",
+    "food": "Kiwi",
+    "grams": 244
+  },
+  {
+    "time": "2026-11-19T19:12:26.951599062+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 15
+  },
+  {
+    "time": "2026-11-19T19:12:33.481663193+02:00",
+    "food": "Arbuus",
+    "grams": 2029
+  },
+  {
+    "time": "2026-11-19T20:25:22.135485901+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 279
+  },
+  {
+    "time": "2026-11-19T20:25:33.784069453+02:00",
+    "food": "Lõhe tomati kastmes",
+    "grams": 240
+  },
+  {
+    "time": "2026-11-19T20:25:41.838541893+02:00",
+    "food": "Merluus (Heik)",
+    "grams": 367
+  },
+  {
+    "time": "2026-11-19T20:25:47.51806953+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 52
+  },
+  {
+    "time": "2026-11-20T19:38:49.311727336+02:00",
+    "food": "Garlic kartul (Aviko)",
+    "grams": 600
+  },
+  {
+    "time": "2026-11-20T19:38:57.875057611+02:00",
+    "food": "Grillviiner juustuga (Rakkvere)",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-20T19:39:09.87977456+02:00",
+    "food": "Terav ketsup (Baltika)",
+    "grams": 77
+  },
+  {
+    "time": "2026-11-20T19:39:16.001979528+02:00",
+    "food": "Sinep meega (Felix)",
+    "grams": 35
+  },
+  {
+    "time": "2026-11-20T19:39:33.366913312+02:00",
+    "food": "Marineeritud heeringas (Koduranna)",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-20T19:39:39.975402751+02:00",
+    "food": "Maasuitsufilee sink (Linnamäe)",
+    "grams": 135
+  },
+  {
+    "time": "2026-11-20T19:39:50.166668532+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 106
+  },
+  {
+    "time": "2026-11-21T02:33:22.532230958+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-21T02:33:29.440752624+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-21T04:06:39.842771592+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 207
+  },
+  {
+    "time": "2026-11-21T04:06:45.182050374+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-21T04:06:52.65833494+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-11-21T18:52:00.349685385+02:00",
+    "food": "Avocado",
+    "grams": 158
+  },
+  {
+    "time": "2026-11-21T18:52:07.077241112+02:00",
+    "food": "Kiwi",
+    "grams": 205
+  },
+  {
+    "time": "2026-11-21T18:52:23.654441609+02:00",
+    "food": "Merluus (Heik)",
+    "grams": 461
+  },
+  {
+    "time": "2026-11-21T18:52:35.52252026+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 279
+  },
+  {
+    "time": "2026-11-21T18:52:43.680204638+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-21T18:52:53.006023733+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 57
+  },
+  {
+    "time": "2026-11-21T22:25:24.352362977+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-21T22:27:58.0345485+02:00",
+    "food": "Jäätis (Milka)",
+    "grams": 225
+  },
+  {
+    "time": "2026-11-22T00:31:11.626794449+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 574
+  },
+  {
+    "time": "2026-11-22T00:31:17.830551818+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-11-22T00:31:22.282241466+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-22T02:13:33.182047548+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-11-22T02:13:37.412058559+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-22T18:06:52.344246621+02:00",
+    "food": "Friikartul (Kullakesed)",
+    "grams": 600
+  },
+  {
+    "time": "2026-11-22T18:07:07.292521684+02:00",
+    "food": "Marineeritud heeringas (Koduranna)",
+    "grams": 500
+  },
+  {
+    "time": "2026-11-22T18:07:19.076354028+02:00",
+    "food": "Toorvorstid (Pühajärve)",
+    "grams": 400
+  },
+  {
+    "time": "2026-11-22T18:07:27.394648899+02:00",
+    "food": "Seavälisfilee (RannaRootsi)",
+    "grams": 150
+  },
+  {
+    "time": "2026-11-22T18:07:34.36241752+02:00",
+    "food": "Terav ketsup (Baltika)",
+    "grams": 93
+  },
+  {
+    "time": "2026-11-22T18:07:41.716181763+02:00",
+    "food": "Sinep meega (Felix)",
+    "grams": 45
+  },
+  {
+    "time": "2026-11-22T18:07:49.329255397+02:00",
+    "food": "Kimchi (Dimdini)",
+    "grams": 250
+  },
+  {
+    "time": "2026-11-22T18:07:53.739783449+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 111
+  },
+  {
+    "time": "2026-11-22T22:45:33.02729007+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-22T22:45:39.171156941+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-23T19:04:52.866880215+02:00",
+    "food": "ChiaSeeds",
+    "grams": 25
+  },
+  {
+    "time": "2026-11-23T19:05:00.383013524+02:00",
+    "food": "Avocado",
+    "grams": 132
+  },
+  {
+    "time": "2026-11-23T19:05:08.359711517+02:00",
+    "food": "Kiwi",
+    "grams": 131
+  },
+  {
+    "time": "2026-11-23T19:05:17.707130155+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 30
+  },
+  {
+    "time": "2026-11-23T19:05:27.075381684+02:00",
+    "food": "Almonds",
+    "grams": 16
+  },
+  {
+    "time": "2026-11-23T19:05:30.015708903+02:00",
+    "food": "Walnuts",
+    "grams": 16
+  },
+  {
+    "time": "2026-11-23T19:29:57.866346083+02:00",
+    "food": "Merluus",
+    "grams": 332
+  },
+  {
+    "time": "2026-11-23T19:30:04.616247228+02:00",
+    "food": "Koorik Leib (Kodukandi)",
+    "grams": 80
+  },
+  {
+    "time": "2026-11-23T19:30:13.802361914+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 310
+  },
+  {
+    "time": "2026-11-23T19:30:30.63743379+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-23T21:16:07.47972484+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 583
+  },
+  {
+    "time": "2026-11-24T18:07:36.67620295+02:00",
+    "food": "Kartul",
+    "grams": 340
+  },
+  {
+    "time": "2026-11-24T18:07:41.025890446+02:00",
+    "food": "Peet",
+    "grams": 350
+  },
+  {
+    "time": "2026-11-24T18:07:48.560314645+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-11-24T18:07:57.264073145+02:00",
+    "food": "Keefir (Gefilus)",
+    "grams": 205
+  },
+  {
+    "time": "2026-11-24T18:08:18.114826633+02:00",
+    "food": "Koorik Leib (Kodukandi)",
+    "grams": 78
+  },
+  {
+    "time": "2026-11-24T18:08:28.991643718+02:00",
+    "food": "Marineeritud seened (COOP)",
+    "grams": 320
+  },
+  {
+    "time": "2026-11-24T18:08:48.614390258+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-24T18:12:40.089983966+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 218
+  },
+  {
+    "time": "2026-11-24T18:56:10.06991669+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 365
+  },
+  {
+    "time": "2026-11-24T18:57:33.117345479+02:00",
+    "food": "Kiwi",
+    "grams": 182
+  },
+  {
+    "time": "2026-11-25T17:57:05.184970549+02:00",
+    "food": "Kartul",
+    "grams": 350
+  },
+  {
+    "time": "2026-11-25T17:57:14.308987908+02:00",
+    "food": "Peet",
+    "grams": 350
+  },
+  {
+    "time": "2026-11-25T17:57:21.096865874+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-11-25T17:57:30.684922321+02:00",
+    "food": "Keefir (Gefilus)",
+    "grams": 205
+  },
+  {
+    "time": "2026-11-25T17:57:36.064685734+02:00",
+    "food": "Marineeritud seened (COOP)",
+    "grams": 320
+  },
+  {
+    "time": "2026-11-25T17:57:42.751501576+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-25T17:57:52.323007083+02:00",
+    "food": "Koorik Leib (Kodukandi)",
+    "grams": 78
+  },
+  {
+    "time": "2026-11-25T17:58:01.265559939+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 205
+  },
+  {
+    "time": "2026-11-25T17:58:11.479108739+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 196
+  },
+  {
+    "time": "2026-11-26T00:20:20.845278399+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 30
+  },
+  {
+    "time": "2026-11-26T00:20:37.847394198+02:00",
+    "food": "Walnuts",
+    "grams": 15
+  },
+  {
+    "time": "2026-11-26T00:20:44.314574176+02:00",
+    "food": "Almonds",
+    "grams": 15
+  },
+  {
+    "time": "2026-11-26T00:44:24.194725302+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 326
+  },
+  {
+    "time": "2026-11-26T00:53:38.187149674+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 578
+  },
+  {
+    "time": "2026-11-26T19:20:52.318061865+02:00",
+    "food": "Marineeritud seened (COOP)",
+    "grams": 320
+  },
+  {
+    "time": "2026-11-26T19:21:03.959924694+02:00",
+    "food": "Merluus",
+    "grams": 172
+  },
+  {
+    "time": "2026-11-26T19:32:17.957857192+02:00",
+    "food": "Arbuus",
+    "grams": 657
+  },
+  {
+    "time": "2026-11-26T19:32:29.824031278+02:00",
+    "food": "Koorik Leib (Kodukandi)",
+    "grams": 78
+  },
+  {
+    "time": "2026-11-26T19:32:35.624645025+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 900
+  },
+  {
+    "time": "2026-11-26T19:39:35.80364217+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 195
+  },
+  {
+    "time": "2026-11-26T23:47:04.636965079+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 211
+  },
+  {
+    "time": "2026-11-27T17:58:29.180086565+02:00",
+    "food": "Markell",
+    "grams": 229
+  },
+  {
+    "time": "2026-11-27T17:58:39.151276459+02:00",
+    "food": "Leib Teradega (Rukkipala)",
+    "grams": 62
+  },
+  {
+    "time": "2026-11-27T17:58:45.901584681+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-27T17:58:58.049234202+02:00",
+    "food": "Marineeritud seened (COOP)",
+    "grams": 320
+  },
+  {
+    "time": "2026-11-27T17:59:07.195379182+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 272
+  },
+  {
+    "time": "2026-11-27T17:59:16.744836031+02:00",
+    "food": "Kreeka Stiilis Yogurt (COOP)",
+    "grams": 380
+  },
+  {
+    "time": "2026-11-27T17:59:17.744836031+02:00",
+    "food": "Mustikad",
+    "grams": 300
+  },
+  {
+    "time": "2026-11-28T00:13:33.323843438+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 576
+  },
+  {
+    "time": "2026-11-28T02:34:34.117622677+02:00",
+    "food": "Almonds",
+    "grams": 15
+  },
+  {
+    "time": "2026-11-28T02:34:38.872456475+02:00",
+    "food": "Walnuts",
+    "grams": 15
+  },
+  {
+    "time": "2026-11-28T02:34:44.090380583+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 30
+  },
+  {
+    "time": "2026-11-28T23:32:18.895205452+02:00",
+    "food": "Mandariin",
+    "grams": 684
+  },
+  {
+    "time": "2026-11-28T23:48:27.703776131+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 572
+  },
+  {
+    "time": "2026-11-28T23:48:28.703776131+02:00",
+    "food": "Külmsuitsuforell (M.V.Wool)",
+    "grams": 200
+  },
+  {
+    "time": "2026-11-28T23:48:29.703776131+02:00",
+    "food": "Leib Teradega (Rukkipala)",
+    "grams": 123
+  },
+  {
+    "time": "2026-11-28T23:48:27.803776131+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 614
+  },
+  {
+    "time": "2026-11-29T01:30:27.4731424+02:00",
+    "food": "Walnuts",
+    "grams": 26
+  },
+  {
+    "time": "2026-11-29T01:30:34.747813334+02:00",
+    "food": "Almonds",
+    "grams": 17
+  },
+  {
+    "time": "2026-11-29T01:30:44.551572928+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 31
+  },
+  {
+    "time": "2026-11-29T01:58:03.986108296+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 396
+  },
+  {
+    "time": "2026-11-29T18:24:47.676519729+02:00",
+    "food": "Arbuus",
+    "grams": 1331
+  },
+  {
+    "time": "2026-11-29T18:26:54.263801517+02:00",
+    "food": "Mustikad",
+    "grams": 125
+  },
+  {
+    "time": "2026-11-29T18:27:01.797498096+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-11-29T18:34:25.823562719+02:00",
+    "food": "Banana",
+    "grams": 380
+  },
+  {
+    "time": "2026-11-29T18:56:34.964522758+02:00",
+    "food": "Merluus",
+    "grams": 170
+  },
+  {
+    "time": "2026-11-29T18:56:55.039472801+02:00",
+    "food": "Leib Teradega (Rukkipala)",
+    "grams": 59
+  },
+  {
+    "time": "2026-11-29T19:11:23.043495109+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-29T19:11:34.706433562+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 282
+  },
+  {
+    "time": "2026-11-30T18:03:36.673002043+02:00",
+    "food": "Kartul",
+    "grams": 356
+  },
+  {
+    "time": "2026-11-30T18:03:44.0046103+02:00",
+    "food": "Peet",
+    "grams": 350
+  },
+  {
+    "time": "2026-11-30T18:03:54.098565617+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-11-30T18:04:13.758381718+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 249
+  },
+  {
+    "time": "2026-11-30T18:04:26.14632222+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-11-30T18:04:36.481679857+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-11-30T18:04:45.687702624+02:00",
+    "food": "Marineeritud seened (COOP)",
+    "grams": 320
+  },
+  {
+    "time": "2026-11-30T18:07:16.158875337+02:00",
+    "food": "Keefir (Gefilus)",
+    "grams": 507
+  },
+  {
+    "time": "2026-11-30T18:50:26.419205579+02:00",
+    "food": "Mädarõigas (WellDone)",
+    "grams": 48
+  },
+  {
+    "time": "2026-11-30T22:18:09.041086261+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 588
+  },
+  {
+    "time": "2026-11-30T22:30:44.553969277+02:00",
+    "food": "Walnuts",
+    "grams": 10
+  },
+  {
+    "time": "2026-11-30T22:30:50.719127061+02:00",
+    "food": "Almonds",
+    "grams": 10
+  },
+  {
+    "time": "2026-11-30T22:30:57.104247325+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 10
+  },
+  {
+    "time": "2026-12-01T17:57:33.939770677+02:00",
+    "food": "Merluus",
+    "grams": 127
+  },
+  {
+    "time": "2026-12-01T17:57:44.570476065+02:00",
+    "food": "Merluus (Heik)",
+    "grams": 255
+  },
+  {
+    "time": "2026-12-01T18:19:30.191093592+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 605
+  },
+  {
+    "time": "2026-12-01T18:19:52.742812717+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-12-01T18:20:02.128639894+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-01T18:20:06.238244356+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 52
+  },
+  {
+    "time": "2026-12-01T18:20:11.515145982+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-01T21:02:27.754690099+02:00",
+    "food": "Walnuts",
+    "grams": 16
+  },
+  {
+    "time": "2026-12-01T21:02:37.927109644+02:00",
+    "food": "Almonds",
+    "grams": 16
+  },
+  {
+    "time": "2026-12-01T21:02:42.864338845+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 30
+  },
+  {
+    "time": "2026-12-01T22:30:20.665245539+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 784
+  },
+  {
+    "time": "2026-12-02T17:31:53.225764161+02:00",
+    "food": "Kartul",
+    "grams": 317
+  },
+  {
+    "time": "2026-12-02T17:32:00.232105053+02:00",
+    "food": "Peet",
+    "grams": 350
+  },
+  {
+    "time": "2026-12-02T17:32:06.300907441+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-12-02T17:32:15.005432175+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 203
+  },
+  {
+    "time": "2026-12-02T17:32:20.284508686+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-12-02T17:32:26.007007872+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-02T17:32:34.244520553+02:00",
+    "food": "Marineeritud seened (COOP)",
+    "grams": 320
+  },
+  {
+    "time": "2026-12-02T18:00:59.198541791+02:00",
+    "food": "Mädarõigas (WellDone)",
+    "grams": 43
+  },
+  {
+    "time": "2026-12-02T22:39:27.824985766+02:00",
+    "food": "Walnuts",
+    "grams": 16
+  },
+  {
+    "time": "2026-12-02T22:39:32.496849245+02:00",
+    "food": "Almonds",
+    "grams": 15
+  },
+  {
+    "time": "2026-12-02T22:39:39.0624679+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 20
+  },
+  {
+    "time": "2026-12-03T00:52:24.985154734+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 800
+  },
+  {
+    "time": "2026-12-03T18:29:24.601932028+02:00",
+    "food": "Merluus",
+    "grams": 473
+  },
+  {
+    "time": "2026-12-03T18:29:32.015609169+02:00",
+    "food": "Tomat Lahtine",
+    "grams": 1222
+  },
+  {
+    "time": "2026-12-03T18:29:45.83444521+02:00",
+    "food": "Marineeritud kurk (Mõisaproua)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-03T18:30:51.653678824+02:00",
+    "food": "Sibul",
+    "grams": 80
+  },
+  {
+    "time": "2026-12-03T18:30:59.912264033+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 110
+  },
+  {
+    "time": "2026-12-03T18:31:05.573716319+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-12-03T23:15:18.942760114+02:00",
+    "food": "Mandariin",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-04T17:25:42.497826229+02:00",
+    "food": "Friikartul (Aviko)",
+    "grams": 700
+  },
+  {
+    "time": "2026-12-04T17:25:51.219849972+02:00",
+    "food": "Grillviiner juustuga (Rakkvere)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-04T17:26:02.279554743+02:00",
+    "food": "Marineeritud heeringas (Koduranna)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-04T17:26:13.217006121+02:00",
+    "food": "Täissuitsuvorst (Oskar)",
+    "grams": 80
+  },
+  {
+    "time": "2026-12-04T17:26:20.248511115+02:00",
+    "food": "Terav ketsup (Baltika)",
+    "grams": 70
+  },
+  {
+    "time": "2026-12-04T17:26:26.270954099+02:00",
+    "food": "Sinep meega (Felix)",
+    "grams": 66
+  },
+  {
+    "time": "2026-12-04T17:26:34.489984395+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 106
+  },
+  {
+    "time": "2026-12-04T21:50:05.666585653+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-04T23:57:59.717182486+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-05T16:56:25.72551215+02:00",
+    "food": "Garlic kartul (Aviko)",
+    "grams": 600
+  },
+  {
+    "time": "2026-12-05T16:56:32.492963976+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 111
+  },
+  {
+    "time": "2026-12-05T16:56:41.076690662+02:00",
+    "food": "Salted Salmon (WideOcean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-05T16:56:54.593158703+02:00",
+    "food": "Juustu sardell (RannaRootsi)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-05T16:56:59.528774828+02:00",
+    "food": "VitamiiniSalat",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-05T16:57:06.158456349+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 212
+  },
+  {
+    "time": "2026-12-05T17:24:10.018196678+02:00",
+    "food": "Terav ketsup (Baltika)",
+    "grams": 90
+  },
+  {
+    "time": "2026-12-05T17:24:21.77848404+02:00",
+    "food": "Mädarõigas (WellDone)",
+    "grams": 31
+  },
+  {
+    "time": "2026-12-05T22:50:55.678099464+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-05T23:40:36.844483634+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-06T00:46:34.217167311+02:00",
+    "food": "Mustikad",
+    "grams": 125
+  },
+  {
+    "time": "2026-12-06T00:46:39.295421267+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-12-06T17:29:06.502636569+02:00",
+    "food": "Arbuus",
+    "grams": 1338
+  },
+  {
+    "time": "2026-12-06T19:25:40.216372268+02:00",
+    "food": "Grillviiner juustuga (Rakkvere)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-06T19:25:48.579185398+02:00",
+    "food": "Kodune kartulisalat (COOP)",
+    "grams": 400
+  },
+  {
+    "time": "2026-12-06T19:25:57.862305632+02:00",
+    "food": "Poolsuitsuvorst (Peetri)",
+    "grams": 120
+  },
+  {
+    "time": "2026-12-06T19:26:05.316710615+02:00",
+    "food": "Sinep meega (Felix)",
+    "grams": 51
+  },
+  {
+    "time": "2026-12-06T19:26:17.502539802+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 80
+  },
+  {
+    "time": "2026-12-06T19:26:24.131425521+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 110
+  },
+  {
+    "time": "2026-12-06T21:44:52.988669066+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-06T21:44:57.580998804+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-06T22:18:55.083773229+02:00",
+    "food": "Mandariin",
+    "grams": 514
+  },
+  {
+    "time": "2026-12-06T23:46:53.701654196+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 354
+  },
+  {
+    "time": "2026-12-07T17:44:58.47855695+02:00",
+    "food": "Toorvorstid (Pühajärve)",
+    "grams": 400
+  },
+  {
+    "time": "2026-12-07T17:45:10.15359647+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 167
+  },
+  {
+    "time": "2026-12-07T17:45:18.329949391+02:00",
+    "food": "Sinep meega (Felix)",
+    "grams": 20
+  },
+  {
+    "time": "2026-12-07T17:45:26.023307718+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 900
+  },
+  {
+    "time": "2026-12-07T17:45:35.371656586+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 238
+  },
+  {
+    "time": "2026-12-07T17:45:42.035235185+02:00",
+    "food": "Terav ketsup (Baltika)",
+    "grams": 65
+  },
+  {
+    "time": "2026-12-07T23:49:54.958617961+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-07T23:50:11.871271493+02:00",
+    "food": "Magnum Mini Almond",
+    "grams": 240
+  },
+  {
+    "time": "2026-12-08T00:22:58.817680511+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 377
+  },
+  {
+    "time": "2026-12-10T19:17:54.450416638+02:00",
+    "food": "Arbuus",
+    "grams": 2773
+  },
+  {
+    "time": "2026-12-10T19:26:12.286565112+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-12-10T19:26:19.153067489+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 112
+  },
+  {
+    "time": "2026-12-10T19:26:25.598803687+02:00",
+    "food": "Red Onions (Dimdini)",
+    "grams": 400
+  },
+  {
+    "time": "2026-12-10T22:49:33.809324261+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 900
+  },
+  {
+    "time": "2026-12-10T22:53:46.107861455+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 190
+  },
+  {
+    "time": "2026-12-11T16:59:53.189671972+02:00",
+    "food": "Keefir (Gefilus)",
+    "grams": 200
+  },
+  {
+    "time": "2026-12-11T17:00:02.357742124+02:00",
+    "food": "Merluus",
+    "grams": 455
+  },
+  {
+    "time": "2026-12-11T17:00:17.121271572+02:00",
+    "food": "Marineeritud Kapsas (Dimdini)",
+    "grams": 350
+  },
+  {
+    "time": "2026-12-11T17:00:35.389761818+02:00",
+    "food": "Soolalõhe lõigud",
+    "grams": 150
+  },
+  {
+    "time": "2026-12-11T17:00:41.193416007+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 113
+  },
+  {
+    "time": "2026-12-12T02:43:28.40520629+02:00",
+    "food": "Kreeka Stiilis Yogurt (COOP)",
+    "grams": 380
+  },
+  {
+    "time": "2026-12-12T02:43:39.324238839+02:00",
+    "food": "Mustikad",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-12T02:56:39.628609129+02:00",
+    "food": "Banana",
+    "grams": 297
+  },
+  {
+    "time": "2026-12-12T01:59:21.97779391+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 361
+  },
+  {
+    "time": "2026-12-12T01:59:27.215604408+02:00",
+    "food": "Kimchi (Dimdini)",
+    "grams": 250
+  },
+  {
+    "time": "2026-12-12T02:05:37.455149406+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 201
+  },
+  {
+    "time": "2026-12-12T02:27:25.4449194+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-12T02:29:04.662860438+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 53
+  },
+  {
+    "time": "2026-12-12T02:44:29.325921095+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-12T02:46:28.655886339+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 58
+  },
+  {
+    "time": "2026-12-12T02:53:09.010836957+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 192
+  },
+  {
+    "time": "2026-12-12T17:31:59.793772239+02:00",
+    "food": "WhiteRice",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-12T17:32:06.6849202+02:00",
+    "food": "White Beans (Coros)",
+    "grams": 800
+  },
+  {
+    "time": "2026-12-12T17:32:18.647960109+02:00",
+    "food": "Soolalõhe lõigud",
+    "grams": 150
+  },
+  {
+    "time": "2026-12-12T17:32:27.549677475+02:00",
+    "food": "Shiitake Seened",
+    "grams": 320
+  },
+  {
+    "time": "2026-12-12T17:32:35.873911315+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 111
+  },
+  {
+    "time": "2026-12-12T17:32:50.861420405+02:00",
+    "food": "Keefir (Gefilus)",
+    "grams": 204
+  },
+  {
+    "time": "2026-12-12T18:16:26.856766606+02:00",
+    "food": "Mädarõigas (WellDone)",
+    "grams": 44
+  },
+  {
+    "time": "2026-12-12T18:16:33.240323493+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 197
+  },
+  {
+    "time": "2026-12-13T01:50:59.119852319+02:00",
+    "food": "Hele viinamari",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-13T02:00:51.836484467+02:00",
+    "food": "Mustikad",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-13T02:01:03.318072405+02:00",
+    "food": "Kreeka Stiilis Yogurt (COOP)",
+    "grams": 380
+  },
+  {
+    "time": "2026-12-13T02:18:30.974007561+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 384
+  },
+  {
+    "time": "2026-12-13T17:56:57.677494657+02:00",
+    "food": "Kuumsuitsutatud Atlandi Lõhe",
+    "grams": 360
+  },
+  {
+    "time": "2026-12-13T17:57:05.425072506+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 113
+  },
+  {
+    "time": "2026-12-13T17:57:11.36949419+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-12-13T17:57:22.447407172+02:00",
+    "food": "Marineeritud Kapsas (Dimdini)",
+    "grams": 350
+  },
+  {
+    "time": "2026-12-13T22:21:29.431994598+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-12-13T22:21:33.131486709+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-13T22:39:02.454044936+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 573
+  },
+  {
+    "time": "2026-12-13T22:39:08.458395713+02:00",
+    "food": "Walnuts",
+    "grams": 16
+  },
+  {
+    "time": "2026-12-13T22:39:15.867462087+02:00",
+    "food": "Almonds",
+    "grams": 16
+  },
+  {
+    "time": "2026-12-13T22:39:22.41683647+02:00",
+    "food": "Pumpkin seeds",
+    "grams": 20
+  },
+  {
+    "time": "2026-12-13T23:54:56.077054876+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 59
+  },
+  {
+    "time": "2026-12-13T23:54:59.319280643+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-12-13T23:59:00.324463548+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 380
+  },
+  {
+    "time": "2026-12-14T18:30:26.042231453+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 900
+  },
+  {
+    "time": "2026-12-15T18:51:09.341950585+02:00",
+    "food": "Peet",
+    "grams": 350
+  },
+  {
+    "time": "2026-12-15T18:51:14.840654663+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-15T18:51:42.209055539+02:00",
+    "food": "Õrnas soolas forell (SaareKala)",
+    "grams": 200
+  },
+  {
+    "time": "2026-12-15T18:51:50.284881964+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 111
+  },
+  {
+    "time": "2026-12-15T18:51:54.978411942+02:00",
+    "food": "Baked Beans (WellDone)",
+    "grams": 200
+  },
+  {
+    "time": "2026-12-15T18:52:23.295644086+02:00",
+    "food": "Marineeritud seened (COOP)",
+    "grams": 320
+  },
+  {
+    "time": "2026-12-16T19:03:49.532739716+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 900
+  },
+  {
+    "time": "2026-12-16T19:03:53.335199216+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-12-16T19:03:58.249715035+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-16T19:31:32.547354225+02:00",
+    "food": "Brown Beans (WellDone)",
+    "grams": 200
+  },
+  {
+    "time": "2026-12-17T16:03:01.674318035+02:00",
+    "food": "Peet",
+    "grams": 350
+  },
+  {
+    "time": "2026-12-17T16:03:06.563553195+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-17T16:03:14.118945202+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 180
+  },
+  {
+    "time": "2026-12-17T16:04:55.512798069+02:00",
+    "food": "Borloti Beans (WellDone)",
+    "grams": 240
+  },
+  {
+    "time": "2026-12-17T16:42:16.194134464+02:00",
+    "food": "Merluus",
+    "grams": 282
+  },
+  {
+    "time": "2026-12-18T19:07:27.047178373+02:00",
+    "food": "Kreeka yogurt (Alma)",
+    "grams": 360
+  },
+  {
+    "time": "2026-12-18T19:25:47.026115508+02:00",
+    "food": "Mustikad",
+    "grams": 400
+  },
+  {
+    "time": "2026-12-18T19:25:55.107099702+02:00",
+    "food": "Keefir (Gefilus)",
+    "grams": 514
+  },
+  {
+    "time": "2026-12-18T19:29:37.528337272+02:00",
+    "food": "Marineeritud Kapsas (Dimdini)",
+    "grams": 350
+  },
+  {
+    "time": "2026-12-18T19:52:07.076553152+02:00",
+    "food": "Merluus (Heik)",
+    "grams": 389
+  },
+  {
+    "time": "2026-12-19T15:40:47.003508625+02:00",
+    "food": "Suitsuvorst (Vasula)",
+    "grams": 224
+  },
+  {
+    "time": "2026-12-19T15:40:57.096311686+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 112
+  },
+  {
+    "time": "2026-12-19T15:41:05.013072616+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 900
+  },
+  {
+    "time": "2026-12-19T15:41:14.621503905+02:00",
+    "food": "Brown Beans (WellDone)",
+    "grams": 200
+  },
+  {
+    "time": "2026-12-19T16:40:20.062141245+02:00",
+    "food": "Sinep meega (Felix)",
+    "grams": 35
+  },
+  {
+    "time": "2026-12-20T19:18:44.237471487+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 168
+  },
+  {
+    "time": "2026-12-20T19:19:01.903217563+02:00",
+    "food": "Rebitud Kuumsuitsu forell",
+    "grams": 250
+  },
+  {
+    "time": "2026-12-20T19:19:09.014228265+02:00",
+    "food": "Merluus (Heik)",
+    "grams": 304
+  },
+  {
+    "time": "2026-12-20T19:19:19.568594107+02:00",
+    "food": "Mädarõigas (WellDone)",
+    "grams": 33
+  },
+  {
+    "time": "2026-12-20T19:19:39.411020343+02:00",
+    "food": "Arbuus",
+    "grams": 2570
+  },
+  {
+    "time": "2026-12-20T22:22:28.895567458+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 537
+  },
+  {
+    "time": "2026-12-21T15:10:35.657609215+02:00",
+    "food": "Kana Rinnafilee (WellDone)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-21T15:10:41.959498104+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-21T15:10:48.143854222+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 115
+  },
+  {
+    "time": "2026-12-21T15:11:02.363918656+02:00",
+    "food": "Soolalõhe lõigud",
+    "grams": 150
+  },
+  {
+    "time": "2026-12-21T15:11:09.051644549+02:00",
+    "food": "Brown Beans (WellDone)",
+    "grams": 200
+  },
+  {
+    "time": "2026-12-21T17:13:51.47954492+02:00",
+    "food": "Mädarõigas (WellDone)",
+    "grams": 35
+  },
+  {
+    "time": "2026-12-21T20:04:17.684850876+02:00",
+    "food": "Mandariin",
+    "grams": 911
+  },
+  {
+    "time": "2026-12-22T15:27:02.566501082+02:00",
+    "food": "Kana Rinnafilee (WellDone)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-22T15:27:37.199364861+02:00",
+    "food": "Kartul",
+    "grams": 602
+  },
+  {
+    "time": "2026-12-22T15:27:57.745267474+02:00",
+    "food": "Peet",
+    "grams": 350
+  },
+  {
+    "time": "2026-12-22T15:28:05.277599848+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 222
+  },
+  {
+    "time": "2026-12-22T15:28:13.495153616+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 114
+  },
+  {
+    "time": "2026-12-22T15:28:25.963324811+02:00",
+    "food": "Soolalõhe lõigud",
+    "grams": 150
+  },
+  {
+    "time": "2026-12-22T15:28:32.754782868+02:00",
+    "food": "Sinep meega (Felix)",
+    "grams": 39
+  },
+  {
+    "time": "2026-12-22T15:28:42.585832152+02:00",
+    "food": "Mädarõigas (WellDone)",
+    "grams": 18
+  },
+  {
+    "time": "2026-12-22T23:21:01.732844625+02:00",
+    "food": "Hele viinamari",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-22T23:43:44.374189983+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 564
+  },
+  {
+    "time": "2026-12-23T00:43:03.793397545+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 111
+  },
+  {
+    "time": "2026-12-23T00:43:07.902522266+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-12-23T00:43:13.078661477+02:00",
+    "food": "Kimchi (Dimdini)",
+    "grams": 250
+  },
+  {
+    "time": "2026-12-23T02:24:09.173373023+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 367
+  },
+  {
+    "time": "2026-12-23T17:05:36.88836494+02:00",
+    "food": "Saslik Klassikalises mar. (Max\u0026Moorits)",
+    "grams": 600
+  },
+  {
+    "time": "2026-12-23T17:06:22.030334242+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-23T17:06:31.354063344+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 109
+  },
+  {
+    "time": "2026-12-23T17:06:39.876696036+02:00",
+    "food": "Soolalõhe lõigud",
+    "grams": 150
+  },
+  {
+    "time": "2026-12-23T17:06:48.150503362+02:00",
+    "food": "Ketsup (Heinz)",
+    "grams": 60
+  },
+  {
+    "time": "2026-12-23T17:06:59.334463443+02:00",
+    "food": "Kallis juust",
+    "grams": 134
+  },
+  {
+    "time": "2026-12-23T21:30:26.774135474+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-23T23:25:58.054751698+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-24T00:38:04.907689743+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 55
+  },
+  {
+    "time": "2026-12-24T00:38:13.586115128+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-24T01:18:32.51522969+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 555
+  },
+  {
+    "time": "2026-12-24T22:19:48.789171803+02:00",
+    "food": "Friikartul (Aviko)",
+    "grams": 900
+  },
+  {
+    "time": "2026-12-24T22:20:01.846623005+02:00",
+    "food": "Pannivorstid (Maks\u0026Moorits)",
+    "grams": 400
+  },
+  {
+    "time": "2026-12-24T22:20:09.602283039+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 52
+  },
+  {
+    "time": "2026-12-24T22:20:16.71580985+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-24T22:20:23.746463627+02:00",
+    "food": "Kallis juust",
+    "grams": 62
+  },
+  {
+    "time": "2026-12-24T22:20:38.25266386+02:00",
+    "food": "Ketsup (Heinz)",
+    "grams": 119
+  },
+  {
+    "time": "2026-12-24T22:20:49.79556096+02:00",
+    "food": "Värskekapsa salat",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-24T23:33:17.668504358+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-24T23:34:36.421220835+02:00",
+    "food": "RedWine",
+    "grams": 1000
+  },
+  {
+    "time": "2026-12-25T19:24:31.323593889+02:00",
+    "food": "Makaronid (Molisana)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-25T19:24:37.589728102+02:00",
+    "food": "VitamiiniSalat",
+    "grams": 400
+  },
+  {
+    "time": "2026-12-25T19:26:06.750606526+02:00",
+    "food": "Ketsup (Heinz)",
+    "grams": 134
+  },
+  {
+    "time": "2026-12-25T19:26:19.966486601+02:00",
+    "food": "Saslik Klassikalises mar. (Max\u0026Moorits)",
+    "grams": 600
+  },
+  {
+    "time": "2026-12-25T19:26:28.505047505+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-12-25T19:26:32.900041644+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-25T19:26:40.17094497+02:00",
+    "food": "Kallis juust",
+    "grams": 119
+  },
+  {
+    "time": "2026-12-25T21:15:11.14891765+02:00",
+    "food": "Ketsup (Heinz)",
+    "grams": 73
+  },
+  {
+    "time": "2026-12-25T21:15:19.236742839+02:00",
+    "food": "��Õllepunnid juustuga",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-25T01:55:29.09757786+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-26T18:27:18.97037658+02:00",
+    "food": "Kartul",
+    "grams": 647
+  },
+  {
+    "time": "2026-12-26T18:27:25.236452558+02:00",
+    "food": "Peet",
+    "grams": 350
+  },
+  {
+    "time": "2026-12-26T18:27:30.532400605+02:00",
+    "food": "Kana Rinnafilee (WellDone)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-26T18:27:38.51235261+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-12-26T18:27:43.022295309+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-26T18:27:52.851715506+02:00",
+    "food": "Sibul",
+    "grams": 150
+  },
+  {
+    "time": "2026-12-26T19:18:35.690947347+02:00",
+    "food": "Mädarõigas (WellDone)",
+    "grams": 30
+  },
+  {
+    "time": "2026-12-26T19:18:52.772015968+02:00",
+    "food": "Ketsup (Heinz)",
+    "grams": 10
+  },
+  {
+    "time": "2026-12-26T19:19:01.77502268+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 238
+  },
+  {
+    "time": "2026-12-26T19:51:20.555967449+02:00",
+    "food": "Küüslaugu leivakesed (COOP)",
+    "grams": 280
+  },
+  {
+    "time": "2026-12-26T20:59:01.844416041+02:00",
+    "food": "Mar. Kurk (sanfood)",
+    "grams": 380
+  },
+  {
+    "time": "2026-12-26T23:45:44.896761203+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 587
+  },
+  {
+    "time": "2026-12-27T17:32:07.529392514+02:00",
+    "food": "Kartul",
+    "grams": 593
+  },
+  {
+    "time": "2026-12-27T17:32:16.46754155+02:00",
+    "food": "Kana Rinnafilee (WellDone)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-27T17:32:24.62734515+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-27T17:32:33.306936028+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-12-27T17:32:38.828511261+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-27T17:32:46.784270852+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 95
+  },
+  {
+    "time": "2026-12-27T17:32:55.787089301+02:00",
+    "food": "Ketsup (Heinz)",
+    "grams": 80
+  },
+  {
+    "time": "2026-12-27T17:33:13.429518452+02:00",
+    "food": "Mädarõigas (WellDone)",
+    "grams": 32
+  },
+  {
+    "time": "2026-12-27T18:27:09.678449543+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-27T19:01:28.134687207+02:00",
+    "food": "Kreeka Stiilis Yogurt (COOP)",
+    "grams": 380
+  },
+  {
+    "time": "2026-12-27T19:01:32.766510119+02:00",
+    "food": "Mustikad",
+    "grams": 150
+  },
+  {
+    "time": "2026-12-27T21:51:22.174573281+02:00",
+    "food": "Chocolade (Karl Fazer)",
+    "grams": 180
+  },
+  {
+    "time": "2026-12-28T16:42:24.512036147+02:00",
+    "food": "Kartul",
+    "grams": 588
+  },
+  {
+    "time": "2026-12-28T16:42:30.455530976+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 111
+  },
+  {
+    "time": "2026-12-28T16:42:37.363630098+02:00",
+    "food": "Salmon (Wide Ocean)",
+    "grams": 200
+  },
+  {
+    "time": "2026-12-28T16:42:48.444207027+02:00",
+    "food": "Mädarõigas (WellDone)",
+    "grams": 24
+  },
+  {
+    "time": "2026-12-28T16:42:54.950137108+02:00",
+    "food": "Ketsup (Heinz)",
+    "grams": 136
+  },
+  {
+    "time": "2026-12-28T16:43:00.754499236+02:00",
+    "food": "Kimchi (Dimdini)",
+    "grams": 250
+  },
+  {
+    "time": "2026-12-28T16:43:06.936578119+02:00",
+    "food": "Bio hapukapsas (Dimdini)",
+    "grams": 650
+  },
+  {
+    "time": "2026-12-28T16:43:32.681721173+02:00",
+    "food": "Kana Rinnafilee (WellDone)",
+    "grams": 500
+  },
+  {
+    "time": "2026-12-28T22:08:56.193020101+02:00",
+    "food": "K�ülmsuitsutatud Atlandi lõhe (Lidl)",
+    "grams": 200
+  },
+  {
+    "time": "2026-12-28T22:10:13.726305813+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 109
+  },
+  {
+    "time": "2026-12-28T22:29:34.839660279+02:00",
+    "food": "Obrero chocolade (Milka)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-28T22:29:41.165527965+02:00",
+    "food": "MiniDelizie jäätis (COOP)",
+    "grams": 300
+  },
+  {
+    "time": "2026-12-28T23:51:51.41737941+02:00",
+    "food": "Tume chocolade Leiger (Kalev)",
+    "grams": 270
+  },
+  {
+    "time": "2026-12-28T23:51:51.41737941+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 400
+  },
+  {
+    "time": "2026-12-28T23:51:51.41737941+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 360
+  },
+  {
+    "time": "2026-12-29T18:14:05.315051345+02:00",
+    "food": "Saslik Klassikalises mar. (Max\u0026Moorits)",
+    "grams": 600
+  },
+  {
+    "time": "2026-12-29T18:14:16.06976462+02:00",
+    "food": "Kartulisalat (Maxima)",
+    "grams": 1000
+  },
+  {
+    "time": "2026-12-29T18:14:24.148171902+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 54
+  },
+  {
+    "time": "2026-12-29T18:14:39.5177045+02:00",
+    "food": "Salmon (Nautica)",
+    "grams": 100
+  },
+  {
+    "time": "2026-12-29T18:14:45.579683071+02:00",
+    "food": "Ketsup (Heinz)",
+    "grams": 64
+  },
+  {
+    "time": "2026-12-29T18:14:55.67164434+02:00",
+    "food": "Mädarõigas (WellDone)",
+    "grams": 39
+  },
+  {
+    "time": "2026-12-29T20:25:19.903658468+02:00",
+    "food": "Hapukapsas (Kadarbiku)",
+    "grams": 900
+  },
+  {
+    "time": "2026-12-29T23:41:14.727166308+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 575
+  },
+  {
+    "time": "2026-12-30T18:23:55.333764998+02:00",
+    "food": "Kana Rinnafilee (WellDone)",
+    "grams": 1456
+  },
+  {
+    "time": "2026-12-30T18:24:05.864827296+02:00",
+    "food": "Terav ketsup (Baltika)",
+    "grams": 126
+  },
+  {
+    "time": "2026-12-30T18:24:19.621783337+02:00",
+    "food": "Mädarõigas (WellDone)",
+    "grams": 42
+  },
+  {
+    "time": "2026-12-30T18:24:28.868786767+02:00",
+    "food": "Heeringas (Vici)",
+    "grams": 432
+  },
+  {
+    "time": "2026-12-30T18:24:38.436836221+02:00",
+    "food": "Leib (Rukkipala)",
+    "grams": 171
+  },
+  {
+    "time": "2026-12-30T19:50:11.17301761+02:00",
+    "food": "Garlic kartul (Aviko)",
+    "grams": 600
+  },
+  {
+    "time": "2026-12-31T02:01:02.235493568+02:00",
+    "food": "Apple (GrannySmith)",
+    "grams": 758
+  }
+]

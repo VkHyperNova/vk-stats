@@ -1,0 +1,682 @@
+{
+  "finance": [
+    {
+      "date": "06-07-2026",
+      "time": "12:56:16",
+      "comment": "profit",
+      "value": 470.7000000000048
+    },
+    {
+      "date": "06-07-2026",
+      "time": "12:56:29",
+      "comment": "sularahaks",
+      "value": -500
+    },
+    {
+      "date": "06-07-2026",
+      "time": "12:56:55",
+      "comment": "pension",
+      "value": 686.7
+    },
+    {
+      "date": "06-07-2026",
+      "time": "12:57:42",
+      "comment": "arved",
+      "value": -28.81
+    },
+    {
+      "date": "06-07-2026",
+      "time": "13:01:30",
+      "comment": "arved",
+      "value": -45.35
+    },
+    {
+      "date": "06-07-2026",
+      "time": "13:01:31",
+      "comment": "arved",
+      "value": -19
+    },
+    {
+      "date": "06-07-2026",
+      "time": "20:49:08",
+      "comment": "bensiin",
+      "value": -42.53
+    },
+    {
+      "date": "06-07-2026",
+      "time": "20:49:13",
+      "comment": "other",
+      "value": -7
+    },
+    {
+      "date": "06-07-2026",
+      "time": "20:49:17",
+      "comment": "food",
+      "value": -2.46
+    },
+    {
+      "date": "06-07-2026",
+      "time": "20:49:48",
+      "comment": "arved",
+      "value": -142.56
+    },
+    {
+      "date": "07-07-2026",
+      "time": "12:27:50",
+      "comment": "arved",
+      "value": -27.28
+    },
+    {
+      "date": "07-07-2026",
+      "time": "13:00:42",
+      "comment": "bonus",
+      "value": 10
+    },
+    {
+      "date": "07-07-2026",
+      "time": "20:03:26",
+      "comment": "w",
+      "value": -30
+    },
+    {
+      "date": "07-07-2026",
+      "time": "20:03:36",
+      "comment": "food",
+      "value": -4.76
+    },
+    {
+      "date": "08-07-2026",
+      "time": "15:16:07",
+      "comment": "wolt",
+      "value": 60.91
+    },
+    {
+      "date": "08-07-2026",
+      "time": "18:01:12",
+      "comment": "catfood",
+      "value": -5.86
+    },
+    {
+      "date": "08-07-2026",
+      "time": "18:01:20",
+      "comment": "food",
+      "value": -16
+    },
+    {
+      "date": "08-07-2026",
+      "time": "18:01:26",
+      "comment": "food",
+      "value": -12.87
+    },
+    {
+      "date": "10-07-2026",
+      "time": "19:22:23",
+      "comment": "food",
+      "value": -0.55
+    },
+    {
+      "date": "10-07-2026",
+      "time": "19:22:28",
+      "comment": "saun",
+      "value": -6
+    },
+    {
+      "date": "11-07-2026",
+      "time": "19:37:36",
+      "comment": "food",
+      "value": -11.95
+    },
+    {
+      "date": "11-07-2026",
+      "time": "19:37:43",
+      "comment": "catfood",
+      "value": -3.26
+    },
+    {
+      "date": "11-07-2026",
+      "time": "19:37:46",
+      "comment": "food",
+      "value": -5.5
+    },
+    {
+      "date": "12-07-2026",
+      "time": "19:37:02",
+      "comment": "saun",
+      "value": -6.5
+    },
+    {
+      "date": "12-07-2026",
+      "time": "19:37:09",
+      "comment": "w",
+      "value": -30
+    },
+    {
+      "date": "12-07-2026",
+      "time": "19:37:14",
+      "comment": "catfood",
+      "value": -4
+    },
+    {
+      "date": "12-07-2026",
+      "time": "19:37:17",
+      "comment": "food",
+      "value": -17.07
+    },
+    {
+      "date": "13-07-2026",
+      "time": "20:50:08",
+      "comment": "food",
+      "value": -3.64
+    },
+    {
+      "date": "14-07-2026",
+      "time": "20:16:09",
+      "comment": "other",
+      "value": -108
+    },
+    {
+      "date": "14-07-2026",
+      "time": "20:16:20",
+      "comment": "catfood",
+      "value": -5
+    },
+    {
+      "date": "14-07-2026",
+      "time": "20:16:23",
+      "comment": "food",
+      "value": -4.38
+    },
+    {
+      "date": "14-07-2026",
+      "time": "20:16:27",
+      "comment": "other",
+      "value": -0.59
+    },
+    {
+      "date": "15-07-2026",
+      "time": "19:20:50",
+      "comment": "food",
+      "value": -5.83
+    },
+    {
+      "date": "15-07-2026",
+      "time": "19:20:59",
+      "comment": "other",
+      "value": -28.8
+    },
+    {
+      "date": "16-07-2026",
+      "time": "19:38:51",
+      "comment": "other",
+      "value": -5
+    },
+    {
+      "date": "16-07-2026",
+      "time": "19:39:00",
+      "comment": "food",
+      "value": -3.28
+    },
+    {
+      "date": "16-07-2026",
+      "time": "19:39:05",
+      "comment": "catfood",
+      "value": -0.3
+    },
+    {
+      "date": "16-07-2026",
+      "time": "19:39:10",
+      "comment": "food",
+      "value": -11.77
+    },
+    {
+      "date": "16-07-2026",
+      "time": "19:39:13",
+      "comment": "other",
+      "value": -2
+    },
+    {
+      "date": "16-07-2026",
+      "time": "19:39:21",
+      "comment": "other",
+      "value": -4.26
+    },
+    {
+      "date": "17-07-2026",
+      "time": "12:58:00",
+      "comment": "wolt",
+      "value": 78.77
+    },
+    {
+      "date": "17-07-2026",
+      "time": "19:19:57",
+      "comment": "catfood",
+      "value": -2
+    },
+    {
+      "date": "17-07-2026",
+      "time": "19:20:05",
+      "comment": "food",
+      "value": -12.58
+    },
+    {
+      "date": "17-07-2026",
+      "time": "19:20:08",
+      "comment": "w",
+      "value": -30
+    },
+    {
+      "date": "17-07-2026",
+      "time": "19:20:12",
+      "comment": "saun",
+      "value": -6
+    },
+    {
+      "date": "18-07-2026",
+      "time": "18:39:34",
+      "comment": "catfood",
+      "value": -2
+    },
+    {
+      "date": "18-07-2026",
+      "time": "18:39:45",
+      "comment": "food",
+      "value": -16.69
+    },
+    {
+      "date": "18-07-2026",
+      "time": "18:39:49",
+      "comment": "food",
+      "value": -4.76
+    },
+    {
+      "date": "18-07-2026",
+      "time": "18:39:53",
+      "comment": "other",
+      "value": -5.57
+    },
+    {
+      "date": "18-07-2026",
+      "time": "18:39:57",
+      "comment": "catfood",
+      "value": -4
+    },
+    {
+      "date": "18-07-2026",
+      "time": "18:40:01",
+      "comment": "other",
+      "value": -2.06
+    },
+    {
+      "date": "19-07-2026",
+      "time": "17:55:07",
+      "comment": "food",
+      "value": -5.13
+    },
+    {
+      "date": "19-07-2026",
+      "time": "17:55:14",
+      "comment": "other",
+      "value": -8.5
+    },
+    {
+      "date": "19-07-2026",
+      "time": "17:55:17",
+      "comment": "saun",
+      "value": -6.5
+    },
+    {
+      "date": "20-07-2026",
+      "time": "19:29:15",
+      "comment": "food",
+      "value": -1.65
+    },
+    {
+      "date": "20-07-2026",
+      "time": "19:29:24",
+      "comment": "other",
+      "value": -19.48
+    },
+    {
+      "date": "20-07-2026",
+      "time": "19:29:42",
+      "comment": "bensiin",
+      "value": -62.56
+    },
+    {
+      "date": "21-07-2026",
+      "time": "15:55:18",
+      "comment": "tee",
+      "value": 25.2
+    },
+    {
+      "date": "22-07-2026",
+      "time": "15:55:46",
+      "comment": "catfood",
+      "value": -3
+    },
+    {
+      "date": "22-07-2026",
+      "time": "15:55:55",
+      "comment": "food",
+      "value": -17.17
+    },
+    {
+      "date": "22-07-2026",
+      "time": "15:56:00",
+      "comment": "catfood",
+      "value": -5.85
+    },
+    {
+      "date": "22-07-2026",
+      "time": "15:56:03",
+      "comment": "food",
+      "value": -21
+    },
+    {
+      "date": "23-07-2026",
+      "time": "15:15:56",
+      "comment": "wolt",
+      "value": 21.26
+    },
+    {
+      "date": "23-07-2026",
+      "time": "20:34:04",
+      "comment": "catfood",
+      "value": -4
+    },
+    {
+      "date": "23-07-2026",
+      "time": "20:34:15",
+      "comment": "food",
+      "value": -16.51
+    },
+    {
+      "date": "24-07-2026",
+      "time": "18:58:20",
+      "comment": "food",
+      "value": -9.92
+    },
+    {
+      "date": "24-07-2026",
+      "time": "18:58:23",
+      "comment": "saun",
+      "value": -6
+    },
+    {
+      "date": "25-07-2026",
+      "time": "16:49:14",
+      "comment": "other",
+      "value": -5.36
+    },
+    {
+      "date": "25-07-2026",
+      "time": "16:49:28",
+      "comment": "food",
+      "value": -14
+    },
+    {
+      "date": "26-07-2026",
+      "time": "18:46:01",
+      "comment": "food",
+      "value": -6.78
+    },
+    {
+      "date": "26-07-2026",
+      "time": "18:46:08",
+      "comment": "saun",
+      "value": -6.5
+    },
+    {
+      "date": "27-07-2026",
+      "time": "19:39:41",
+      "comment": "w",
+      "value": -30
+    },
+    {
+      "date": "27-07-2026",
+      "time": "19:39:52",
+      "comment": "other",
+      "value": -1.5
+    },
+    {
+      "date": "27-07-2026",
+      "time": "19:39:59",
+      "comment": "catfood",
+      "value": -8.85
+    },
+    {
+      "date": "27-07-2026",
+      "time": "19:40:02",
+      "comment": "food",
+      "value": -9
+    },
+    {
+      "date": "28-07-2026",
+      "time": "18:14:34",
+      "comment": "other",
+      "value": -5.75
+    },
+    {
+      "date": "28-07-2026",
+      "time": "18:14:39",
+      "comment": "catfood",
+      "value": -1.25
+    },
+    {
+      "date": "28-07-2026",
+      "time": "18:14:41",
+      "comment": "food",
+      "value": -18
+    },
+    {
+      "date": "29-07-2026",
+      "time": "19:21:35",
+      "comment": "catfood",
+      "value": -1.5
+    },
+    {
+      "date": "29-07-2026",
+      "time": "19:21:41",
+      "comment": "food",
+      "value": -2.5
+    },
+    {
+      "date": "29-07-2026",
+      "time": "19:21:45",
+      "comment": "catfood",
+      "value": -3
+    },
+    {
+      "date": "29-07-2026",
+      "time": "19:21:48",
+      "comment": "other",
+      "value": -5.3
+    },
+    {
+      "date": "29-07-2026",
+      "time": "19:21:54",
+      "comment": "food",
+      "value": -7.7
+    },
+    {
+      "date": "30-07-2026",
+      "time": "19:05:56",
+      "comment": "catfood",
+      "value": -1.25
+    },
+    {
+      "date": "30-07-2026",
+      "time": "19:05:59",
+      "comment": "other",
+      "value": -5.3
+    },
+    {
+      "date": "30-07-2026",
+      "time": "19:06:06",
+      "comment": "food",
+      "value": -18.25
+    },
+    {
+      "date": "31-07-2026",
+      "time": "18:35:33",
+      "comment": "catfood",
+      "value": -3
+    },
+    {
+      "date": "31-07-2026",
+      "time": "18:35:39",
+      "comment": "food",
+      "value": -18.72
+    },
+    {
+      "date": "31-07-2026",
+      "time": "18:35:45",
+      "comment": "food",
+      "value": -1.19
+    },
+    {
+      "date": "31-07-2026",
+      "time": "18:36:02",
+      "comment": "tee",
+      "value": -4
+    },
+    {
+      "date": "31-07-2026",
+      "time": "18:36:04",
+      "comment": "saun",
+      "value": -6
+    },
+    {
+      "date": "01-08-2026",
+      "time": "18:16:05",
+      "comment": "catfood",
+      "value": -3.77
+    },
+    {
+      "date": "01-08-2026",
+      "time": "18:16:13",
+      "comment": "other",
+      "value": -5.3
+    },
+    {
+      "date": "01-08-2026",
+      "time": "18:16:18",
+      "comment": "food",
+      "value": -8.7
+    },
+    {
+      "date": "02-08-2026",
+      "time": "18:16:45",
+      "comment": "food",
+      "value": -9.15
+    },
+    {
+      "date": "02-08-2026",
+      "time": "18:17:01",
+      "comment": "saun",
+      "value": -6.5
+    },
+    {
+      "date": "03-08-2026",
+      "time": "14:15:03",
+      "comment": "arved",
+      "value": -19
+    },
+    {
+      "date": "03-08-2026",
+      "time": "19:25:39",
+      "comment": "wolt",
+      "value": 125.12
+    },
+    {
+      "date": "03-08-2026",
+      "time": "19:25:46",
+      "comment": "catfood",
+      "value": -2.5
+    },
+    {
+      "date": "03-08-2026",
+      "time": "19:25:49",
+      "comment": "other",
+      "value": -5.3
+    },
+    {
+      "date": "03-08-2026",
+      "time": "19:25:55",
+      "comment": "food",
+      "value": -19.49
+    },
+    {
+      "date": "03-08-2026",
+      "time": "19:25:59",
+      "comment": "w",
+      "value": -30
+    },
+    {
+      "date": "03-08-2026",
+      "time": "19:26:04",
+      "comment": "other",
+      "value": -4
+    },
+    {
+      "date": "03-08-2026",
+      "time": "19:26:07",
+      "comment": "food",
+      "value": -3.19
+    },
+    {
+      "date": "04-08-2026",
+      "time": "18:18:34",
+      "comment": "food",
+      "value": -1.84
+    },
+    {
+      "date": "04-08-2026",
+      "time": "18:18:45",
+      "comment": "catfood",
+      "value": -4.81
+    },
+    {
+      "date": "04-08-2026",
+      "time": "18:18:49",
+      "comment": "other",
+      "value": -5.3
+    },
+    {
+      "date": "04-08-2026",
+      "time": "18:18:51",
+      "comment": "food",
+      "value": -11
+    },
+    {
+      "date": "05-08-2026",
+      "time": "22:50:25",
+      "comment": "food",
+      "value": -13.45
+    },
+    {
+      "date": "05-08-2026",
+      "time": "22:50:41",
+      "comment": "catfood",
+      "value": -0.85
+    },
+    {
+      "date": "05-08-2026",
+      "time": "22:51:10",
+      "comment": "other",
+      "value": -6.39
+    },
+    {
+      "date": "05-08-2026",
+      "time": "22:51:15",
+      "comment": "bensiin",
+      "value": -59.22
+    },
+    {
+      "date": "05-08-2026",
+      "time": "22:51:29",
+      "comment": "other",
+      "value": -12.19
+    }
+  ]
+}

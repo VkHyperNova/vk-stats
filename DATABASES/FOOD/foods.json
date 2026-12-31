@@ -1,0 +1,1072 @@
+[
+  {
+    "Name": "Kuumsuitsutatud Atlandi Lõhe",
+    "Kcal": 423,
+    "Protein": 21,
+    "Carbs": 0,
+    "Fat": 38,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 2.8
+  },
+  {
+    "Name": "Marineeritud Kapsas (Dimdini)",
+    "Kcal": 21,
+    "Protein": 0.7,
+    "Carbs": 4.4,
+    "Fat": 0.11,
+    "Fiber": 2.2,
+    "Sugar": 2.3,
+    "Salt": 1.3
+  },
+  {
+    "Name": "Ploom",
+    "Kcal": 46,
+    "Protein": 0.7,
+    "Carbs": 11.4,
+    "Fat": 0.3,
+    "Fiber": 1.4,
+    "Sugar": 0,
+    "Salt": 0
+  },
+  {
+    "Name": "Banana",
+    "Kcal": 89,
+    "Protein": 1.1,
+    "Carbs": 22.8,
+    "Fat": 0.3,
+    "Fiber": 2.6,
+    "Sugar": 0,
+    "Salt": 0.003
+  },
+  {
+    "Name": "Arbuus",
+    "Kcal": 30,
+    "Protein": 0.6,
+    "Carbs": 7.6,
+    "Fat": 0.2,
+    "Fiber": 0.4,
+    "Sugar": 0,
+    "Salt": 0.003
+  },
+  {
+    "Name": "Hapukapsas (Kadarbiku)",
+    "Kcal": 28,
+    "Protein": 0.9,
+    "Carbs": 4.5,
+    "Fat": 0.2,
+    "Fiber": 3,
+    "Sugar": 3.9,
+    "Salt": 1.5
+  },
+  {
+    "Name": "Atlantic Salmon",
+    "Kcal": 141,
+    "Protein": 18,
+    "Carbs": 0,
+    "Fat": 7.6,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 3
+  },
+  {
+    "Name": "Leib (Rukkipala)",
+    "Kcal": 252,
+    "Protein": 0,
+    "Carbs": 46,
+    "Fat": 1.5,
+    "Fiber": 10.7,
+    "Sugar": 0.8,
+    "Salt": 1
+  },
+  {
+    "Name": "Mandariin",
+    "Kcal": 53,
+    "Protein": 0.8,
+    "Carbs": 13.3,
+    "Fat": 0.3,
+    "Fiber": 1.8,
+    "Sugar": 0,
+    "Salt": 0.005
+  },
+  {
+    "Name": "Salmon (Wide Ocean)",
+    "Kcal": 141,
+    "Protein": 18,
+    "Carbs": 0,
+    "Fat": 7.6,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 3
+  },
+  {
+    "Name": "Korean Salad (Dimdini)",
+    "Kcal": 92,
+    "Protein": 1.3,
+    "Carbs": 12,
+    "Fat": 3.6,
+    "Fiber": 2,
+    "Sugar": 9.2,
+    "Salt": 1.6
+  },
+  {
+    "Name": "Pirn",
+    "Kcal": 57,
+    "Protein": 0.4,
+    "Carbs": 15.2,
+    "Fat": 0.1,
+    "Fiber": 3.1,
+    "Sugar": 0,
+    "Salt": 0.003
+  },
+  {
+    "Name": "Punane Viinamari",
+    "Kcal": 69,
+    "Protein": 0.7,
+    "Carbs": 18.1,
+    "Fat": 0.2,
+    "Fiber": 0.9,
+    "Sugar": 0,
+    "Salt": 0.005
+  },
+  {
+    "Name": "Walnuts",
+    "Kcal": 654,
+    "Protein": 15.2,
+    "Carbs": 13.7,
+    "Fat": 65.2,
+    "Fiber": 6.7,
+    "Sugar": 0,
+    "Salt": 0.005
+  },
+  {
+    "Name": "Almonds",
+    "Kcal": 579,
+    "Protein": 21.2,
+    "Carbs": 21.6,
+    "Fat": 49.9,
+    "Fiber": 12.5,
+    "Sugar": 0,
+    "Salt": 0.003
+  },
+  {
+    "Name": "Apple (GrannySmith)",
+    "Kcal": 52,
+    "Protein": 0.3,
+    "Carbs": 13.8,
+    "Fat": 0.2,
+    "Fiber": 2.4,
+    "Sugar": 0,
+    "Salt": 0.003
+  },
+  {
+    "Name": "Keefir (Gefilus)",
+    "Kcal": 53,
+    "Protein": 3.3,
+    "Carbs": 4.2,
+    "Fat": 2.5,
+    "Fiber": 0,
+    "Sugar": 4.2,
+    "Salt": 0.1
+  },
+  {
+    "Name": "Kartul",
+    "Kcal": 77,
+    "Protein": 2,
+    "Carbs": 17.5,
+    "Fat": 0.1,
+    "Fiber": 2.2,
+    "Sugar": 0,
+    "Salt": 0.015
+  },
+  {
+    "Name": "Kreeka Stiilis Yogurt (COOP)",
+    "Kcal": 98,
+    "Protein": 4.2,
+    "Carbs": 4.4,
+    "Fat": 7,
+    "Fiber": 0,
+    "Sugar": 4.4,
+    "Salt": 0.1
+  },
+  {
+    "Name": "Peet",
+    "Kcal": 48,
+    "Protein": 1.8,
+    "Carbs": 8.6,
+    "Fat": 0.1,
+    "Fiber": 2,
+    "Sugar": 0,
+    "Salt": 0
+  },
+  {
+    "Name": "Heeringas (Vici)",
+    "Kcal": 169,
+    "Protein": 12,
+    "Carbs": 0.6,
+    "Fat": 13,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 4.5
+  },
+  {
+    "Name": "Kõrvits",
+    "Kcal": 60,
+    "Protein": 0.5,
+    "Carbs": 14,
+    "Fat": 0.1,
+    "Fiber": 1,
+    "Sugar": 12,
+    "Salt": 0.2
+  },
+  {
+    "Name": "Magnum Mini Almond",
+    "Kcal": 348,
+    "Protein": 4.7,
+    "Carbs": 32,
+    "Fat": 22,
+    "Fiber": 1.1,
+    "Sugar": 28,
+    "Salt": 0.14
+  },
+  {
+    "Name": "Merluus",
+    "Kcal": 113,
+    "Protein": 25,
+    "Carbs": 0,
+    "Fat": 0.9,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 2
+  },
+  {
+    "Name": "Dark Chocolate (Pergale)",
+    "Kcal": 571,
+    "Protein": 7.9,
+    "Carbs": 44,
+    "Fat": 39,
+    "Fiber": 0,
+    "Sugar": 39,
+    "Salt": 0.015
+  },
+  {
+    "Name": "Õrnas soolas forell (SaareKala)",
+    "Kcal": 151,
+    "Protein": 19.7,
+    "Carbs": 0,
+    "Fat": 10.3,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 3
+  },
+  {
+    "Name": "Dark Chocolate (COOP)",
+    "Kcal": 533,
+    "Protein": 0,
+    "Carbs": 54,
+    "Fat": 31,
+    "Fiber": 7.4,
+    "Sugar": 50,
+    "Salt": 0
+  },
+  {
+    "Name": "MiniDelizie jäätis (COOP)",
+    "Kcal": 300,
+    "Protein": 3.9,
+    "Carbs": 27,
+    "Fat": 19,
+    "Fiber": 1.6,
+    "Sugar": 26,
+    "Salt": 0.16
+  },
+  {
+    "Name": "Pumpkin seeds",
+    "Kcal": 602,
+    "Protein": 37,
+    "Carbs": 5.3,
+    "Fat": 8.2,
+    "Fiber": 4.3,
+    "Sugar": 0,
+    "Salt": 0.2
+  },
+  {
+    "Name": "Hele viinamari",
+    "Kcal": 69,
+    "Protein": 0.7,
+    "Carbs": 18.1,
+    "Fat": 0.2,
+    "Fiber": 0.9,
+    "Sugar": 0,
+    "Salt": 0.005
+  },
+  {
+    "Name": "Kreeka yogurt (Alma)",
+    "Kcal": 80,
+    "Protein": 7,
+    "Carbs": 4,
+    "Fat": 4,
+    "Fiber": 0,
+    "Sugar": 4,
+    "Salt": 0.1
+  },
+  {
+    "Name": "Lightly salted salmon (Vici)",
+    "Kcal": 254,
+    "Protein": 20.3,
+    "Carbs": 0.5,
+    "Fat": 19,
+    "Fiber": 0,
+    "Sugar": 0.42,
+    "Salt": 3.5
+  },
+  {
+    "Name": "Külmsuitsu forell (SaareKala)",
+    "Kcal": 190,
+    "Protein": 20.1,
+    "Carbs": 0,
+    "Fat": 12.1,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 4.2
+  },
+  {
+    "Name": "Värskesoola kurk (Maxima)",
+    "Kcal": 10,
+    "Protein": 0.5,
+    "Carbs": 1.4,
+    "Fat": 0.3,
+    "Fiber": 0.5,
+    "Sugar": 0.3,
+    "Salt": 2.4
+  },
+  {
+    "Name": "White Beans (Coros)",
+    "Kcal": 91,
+    "Protein": 5.5,
+    "Carbs": 13,
+    "Fat": 0.7,
+    "Fiber": 4.3,
+    "Sugar": 3.4,
+    "Salt": 0.65
+  },
+  {
+    "Name": "Garlic kartul (Aviko)",
+    "Kcal": 128,
+    "Protein": 2.3,
+    "Carbs": 20,
+    "Fat": 3.6,
+    "Fiber": 2.8,
+    "Sugar": 0.6,
+    "Salt": 0.63
+  },
+  {
+    "Name": "Marineeritud kurk (Extra)",
+    "Kcal": 27,
+    "Protein": 0.8,
+    "Carbs": 5,
+    "Fat": 0.5,
+    "Fiber": 0.6,
+    "Sugar": 3.9,
+    "Salt": 1.1
+  },
+  {
+    "Name": "Kuumsuitsu heeringas (Maxima)",
+    "Kcal": 156,
+    "Protein": 17,
+    "Carbs": 0,
+    "Fat": 9.9,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 2
+  },
+  {
+    "Name": "Kalev bitter87",
+    "Kcal": 544,
+    "Protein": 13,
+    "Carbs": 15,
+    "Fat": 43,
+    "Fiber": 18,
+    "Sugar": 7.9,
+    "Salt": 0.03
+  },
+  {
+    "Name": "Friikartul (Kullakesed)",
+    "Kcal": 152,
+    "Protein": 2.5,
+    "Carbs": 24,
+    "Fat": 4.5,
+    "Fiber": 2.6,
+    "Sugar": 0.4,
+    "Salt": 0.05
+  },
+  {
+    "Name": "Terav ketsup (Baltika)",
+    "Kcal": 91,
+    "Protein": 1,
+    "Carbs": 21.5,
+    "Fat": 0,
+    "Fiber": 0,
+    "Sugar": 17.9,
+    "Salt": 2.1
+  },
+  {
+    "Name": "Grillviiner juustuga (Rakkvere)",
+    "Kcal": 196,
+    "Protein": 14,
+    "Carbs": 2.5,
+    "Fat": 14,
+    "Fiber": 0,
+    "Sugar": 1.8,
+    "Salt": 1.7
+  },
+  {
+    "Name": "Värskekapsasalat (Dimdini)",
+    "Kcal": 101,
+    "Protein": 1,
+    "Carbs": 9,
+    "Fat": 6.9,
+    "Fiber": 0,
+    "Sugar": 5.6,
+    "Salt": 0.9
+  },
+  {
+    "Name": "Obrero chocolade (Milka)",
+    "Kcal": 556,
+    "Protein": 5,
+    "Carbs": 56,
+    "Fat": 34,
+    "Fiber": 1.7,
+    "Sugar": 48,
+    "Salt": 0.39
+  },
+  {
+    "Name": "Keefir (ValioGefilus)",
+    "Kcal": 53,
+    "Protein": 3.3,
+    "Carbs": 4.2,
+    "Fat": 2.5,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 0.1
+  },
+  {
+    "Name": "RakverePihvid",
+    "Kcal": 223,
+    "Protein": 15,
+    "Carbs": 8.6,
+    "Fat": 5.8,
+    "Fiber": 0,
+    "Sugar": 3.2,
+    "Salt": 1.5
+  },
+  {
+    "Name": "Toorvorstid (Pühajärve)",
+    "Kcal": 254,
+    "Protein": 18,
+    "Carbs": 2.1,
+    "Fat": 19,
+    "Fiber": 0,
+    "Sugar": 0.2,
+    "Salt": 1.4
+  },
+  {
+    "Name": "Kimchi (Dimdini)",
+    "Kcal": 28,
+    "Protein": 1.2,
+    "Carbs": 4.2,
+    "Fat": 0.4,
+    "Fiber": 1.5,
+    "Sugar": 0.07,
+    "Salt": 2.8
+  },
+  {
+    "Name": "Munad",
+    "Kcal": 143,
+    "Protein": 12.6,
+    "Carbs": 0.7,
+    "Fat": 9.5,
+    "Fiber": 0,
+    "Sugar": 0.4,
+    "Salt": 0.36
+  },
+  {
+    "Name": "Hapukapsas klassikaline",
+    "Kcal": 25,
+    "Protein": 0,
+    "Carbs": 4,
+    "Fat": 0.19,
+    "Fiber": 2.4,
+    "Sugar": 3.1,
+    "Salt": 1.7
+  },
+  {
+    "Name": "Marineeritud seened (COOP)",
+    "Kcal": 16,
+    "Protein": 1.8,
+    "Carbs": 4.5,
+    "Fat": 0.7,
+    "Fiber": 0,
+    "Sugar": 2,
+    "Salt": 1.3
+  },
+  {
+    "Name": "Kapsasalat tilliga",
+    "Kcal": 80,
+    "Protein": 1.8,
+    "Carbs": 8.6,
+    "Fat": 5.3,
+    "Fiber": 0,
+    "Sugar": 5.7,
+    "Salt": 0.5
+  },
+  {
+    "Name": "RedWine",
+    "Kcal": 76,
+    "Protein": 0,
+    "Carbs": 0,
+    "Fat": 0,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 0
+  },
+  {
+    "Name": "Suitsuvorst (Maka\u0026Moorits)",
+    "Kcal": 325,
+    "Protein": 16,
+    "Carbs": 2.2,
+    "Fat": 28,
+    "Fiber": 0,
+    "Sugar": 0.6,
+    "Salt": 2.3
+  },
+  {
+    "Name": "Kodune kartulisalat (COOP)",
+    "Kcal": 161,
+    "Protein": 4.3,
+    "Carbs": 8.1,
+    "Fat": 12.1,
+    "Fiber": 0.9,
+    "Sugar": 1.1,
+    "Salt": 0.8
+  },
+  {
+    "Name": "Kiwi",
+    "Kcal": 61,
+    "Protein": 1.1,
+    "Carbs": 14.7,
+    "Fat": 0.5,
+    "Fiber": 3,
+    "Sugar": 9,
+    "Salt": 0.003
+  },
+  {
+    "Name": "ChiaSeeds",
+    "Kcal": 486,
+    "Protein": 16.5,
+    "Carbs": 42.1,
+    "Fat": 30.7,
+    "Fiber": 34.4,
+    "Sugar": 0,
+    "Salt": 0.016
+  },
+  {
+    "Name": "Brown Beans (WellDone)",
+    "Kcal": 74,
+    "Protein": 4.5,
+    "Carbs": 9.6,
+    "Fat": 0.5,
+    "Fiber": 6.3,
+    "Sugar": 2.6,
+    "Salt": 0.78
+  },
+  {
+    "Name": "Hernes (Salvest)",
+    "Kcal": 74,
+    "Protein": 5,
+    "Carbs": 8,
+    "Fat": 1,
+    "Fiber": 5.5,
+    "Sugar": 0,
+    "Salt": 0.7
+  },
+  {
+    "Name": "Merluus (Heik)",
+    "Kcal": 112,
+    "Protein": 21.2,
+    "Carbs": 0,
+    "Fat": 2.4,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 2.5
+  },
+  {
+    "Name": "Lõhe tomati kastmes",
+    "Kcal": 151,
+    "Protein": 12.8,
+    "Carbs": 5.7,
+    "Fat": 8.5,
+    "Fiber": 0,
+    "Sugar": 4,
+    "Salt": 1.1
+  },
+  {
+    "Name": "Marineeritud heeringas (Koduranna)",
+    "Kcal": 136,
+    "Protein": 7,
+    "Carbs": 8.8,
+    "Fat": 8.1,
+    "Fiber": 0,
+    "Sugar": 7.7,
+    "Salt": 4
+  },
+  {
+    "Name": "Maasuitsufilee sink (Linnamäe)",
+    "Kcal": 128.3,
+    "Protein": 22.5,
+    "Carbs": 0.9,
+    "Fat": 3.8,
+    "Fiber": 0,
+    "Sugar": 0.4,
+    "Salt": 2.8
+  },
+  {
+    "Name": "Sinep meega (Felix)",
+    "Kcal": 226,
+    "Protein": 4.5,
+    "Carbs": 29,
+    "Fat": 9.9,
+    "Fiber": 0,
+    "Sugar": 27,
+    "Salt": 2
+  },
+  {
+    "Name": "Avocado",
+    "Kcal": 160,
+    "Protein": 2,
+    "Carbs": 8.5,
+    "Fat": 14.7,
+    "Fiber": 6.7,
+    "Sugar": 0.7,
+    "Salt": 0.01
+  },
+  {
+    "Name": "Jäätis (Milka)",
+    "Kcal": 356,
+    "Protein": 3.7,
+    "Carbs": 31,
+    "Fat": 24,
+    "Fiber": 0.8,
+    "Sugar": 28,
+    "Salt": 0.17
+  },
+  {
+    "Name": "Seavälisfilee (RannaRootsi)",
+    "Kcal": 115,
+    "Protein": 18.5,
+    "Carbs": 1.2,
+    "Fat": 4,
+    "Fiber": 0,
+    "Sugar": 0.5,
+    "Salt": 3
+  },
+  {
+    "Name": "Koorik Leib (Kodukandi)",
+    "Kcal": 282,
+    "Protein": 7,
+    "Carbs": 38,
+    "Fat": 2.1,
+    "Fiber": 14,
+    "Sugar": 1.9,
+    "Salt": 0.89
+  },
+  {
+    "Name": "Mustikad",
+    "Kcal": 57,
+    "Protein": 0.74,
+    "Carbs": 14.5,
+    "Fat": 0.33,
+    "Fiber": 2.4,
+    "Sugar": 10,
+    "Salt": 0.003
+  },
+  {
+    "Name": "Leib Teradega (Rukkipala)",
+    "Kcal": 242,
+    "Protein": 8.8,
+    "Carbs": 42.7,
+    "Fat": 1.6,
+    "Fiber": 11,
+    "Sugar": 4.5,
+    "Salt": 1.1
+  },
+  {
+    "Name": "Markell",
+    "Kcal": 334,
+    "Protein": 17,
+    "Carbs": 0.3,
+    "Fat": 29,
+    "Fiber": 0,
+    "Sugar": 0.02,
+    "Salt": 4.5
+  },
+  {
+    "Name": "Külmsuitsuforell (M.V.Wool)",
+    "Kcal": 159,
+    "Protein": 21,
+    "Carbs": 0,
+    "Fat": 0.4,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 3
+  },
+  {
+    "Name": "Mädarõigas (WellDone)",
+    "Kcal": 126,
+    "Protein": 3.2,
+    "Carbs": 12,
+    "Fat": 6,
+    "Fiber": 4.7,
+    "Sugar": 8.8,
+    "Salt": 0.37
+  },
+  {
+    "Name": "Tomat Lahtine",
+    "Kcal": 23,
+    "Protein": 0.55,
+    "Carbs": 3.45,
+    "Fat": 0.3,
+    "Fiber": 1.2,
+    "Sugar": 3.35,
+    "Salt": 0.01
+  },
+  {
+    "Name": "Marineeritud kurk (Mõisaproua)",
+    "Kcal": 12.9,
+    "Protein": 0.8,
+    "Carbs": 4,
+    "Fat": 0,
+    "Fiber": 0,
+    "Sugar": 2.5,
+    "Salt": 1.8
+  },
+  {
+    "Name": "Sibul",
+    "Kcal": 40,
+    "Protein": 1.1,
+    "Carbs": 9.3,
+    "Fat": 0.1,
+    "Fiber": 1.7,
+    "Sugar": 4.2,
+    "Salt": 0.01
+  },
+  {
+    "Name": "Friikartul (Aviko)",
+    "Kcal": 145,
+    "Protein": 2.5,
+    "Carbs": 23.5,
+    "Fat": 4,
+    "Fiber": 2.5,
+    "Sugar": 0.5,
+    "Salt": 0.1
+  },
+  {
+    "Name": "Täissuitsuvorst (Oskar)",
+    "Kcal": 286,
+    "Protein": 28.3,
+    "Carbs": 0.6,
+    "Fat": 26.6,
+    "Fiber": 0,
+    "Sugar": 0.5,
+    "Salt": 3.6
+  },
+  {
+    "Name": "Juustu sardell (RannaRootsi)",
+    "Kcal": 288,
+    "Protein": 11.1,
+    "Carbs": 2.2,
+    "Fat": 26,
+    "Fiber": 0,
+    "Sugar": 0.4,
+    "Salt": 2.4
+  },
+  {
+    "Name": "VitamiiniSalat",
+    "Kcal": 93,
+    "Protein": 1.2,
+    "Carbs": 11.2,
+    "Fat": 6.2,
+    "Fiber": 0,
+    "Sugar": 8.5,
+    "Salt": 1
+  },
+  {
+    "Name": "Salted Salmon (WideOcean)",
+    "Kcal": 183,
+    "Protein": 17,
+    "Carbs": 0.5,
+    "Fat": 13,
+    "Fiber": 0,
+    "Sugar": 0.5,
+    "Salt": 3.9
+  },
+  {
+    "Name": "Poolsuitsuvorst (Peetri)",
+    "Kcal": 267,
+    "Protein": 12,
+    "Carbs": 3,
+    "Fat": 23,
+    "Fiber": 0,
+    "Sugar": 0.2,
+    "Salt": 2.7
+  },
+  {
+    "Name": "Red Onions (Dimdini)",
+    "Kcal": 103,
+    "Protein": 0.6,
+    "Carbs": 25.6,
+    "Fat": 0.3,
+    "Fiber": 0,
+    "Sugar": 21.7,
+    "Salt": 1.7
+  },
+  {
+    "Name": "Soolalõhe lõigud",
+    "Kcal": 165,
+    "Protein": 20.6,
+    "Carbs": 0.1,
+    "Fat": 9.2,
+    "Fiber": 0,
+    "Sugar": 0.1,
+    "Salt": 3
+  },
+  {
+    "Name": "Shiitake Seened",
+    "Kcal": 21,
+    "Protein": 1.7,
+    "Carbs": 5,
+    "Fat": 0,
+    "Fiber": 0,
+    "Sugar": 2,
+    "Salt": 0.7
+  },
+  {
+    "Name": "WhiteRice",
+    "Kcal": 130,
+    "Protein": 2.7,
+    "Carbs": 28.2,
+    "Fat": 0.3,
+    "Fiber": 0.4,
+    "Sugar": 0.1,
+    "Salt": 0
+  },
+  {
+    "Name": "Baked Beans (WellDone)",
+    "Kcal": 95,
+    "Protein": 4.9,
+    "Carbs": 15,
+    "Fat": 0.6,
+    "Fiber": 5,
+    "Sugar": 5.7,
+    "Salt": 0.97
+  },
+  {
+    "Name": "Lentils (WellDone)",
+    "Kcal": 86,
+    "Protein": 6.1,
+    "Carbs": 12,
+    "Fat": 0.4,
+    "Fiber": 4.8,
+    "Sugar": 0,
+    "Salt": 0.55
+  },
+  {
+    "Name": "Borloti Beans (WellDone)",
+    "Kcal": 73,
+    "Protein": 4.3,
+    "Carbs": 11,
+    "Fat": 0.2,
+    "Fiber": 4.5,
+    "Sugar": 3,
+    "Salt": 0.9
+  },
+  {
+    "Name": "Suitsuvorst (Vasula)",
+    "Kcal": 320,
+    "Protein": 16,
+    "Carbs": 2,
+    "Fat": 27,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 3
+  },
+  {
+    "Name": "Rebitud Kuumsuitsu forell",
+    "Kcal": 148,
+    "Protein": 21.9,
+    "Carbs": 0,
+    "Fat": 6.7,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 1.5
+  },
+  {
+    "Name": "Kana Rinnafilee (WellDone)",
+    "Kcal": 103,
+    "Protein": 21.9,
+    "Carbs": 0,
+    "Fat": 1.7,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 0
+  },
+  {
+    "Name": "Saslik Klassikalises mar. (Max\u0026Moorits)",
+    "Kcal": 165,
+    "Protein": 16,
+    "Carbs": 1.14,
+    "Fat": 11,
+    "Fiber": 0,
+    "Sugar": 0.8,
+    "Salt": 1.5
+  },
+  {
+    "Name": "Ketsup (Heinz)",
+    "Kcal": 102,
+    "Protein": 1.2,
+    "Carbs": 23.2,
+    "Fat": 0.1,
+    "Fiber": 0,
+    "Sugar": 22.8,
+    "Salt": 1.8
+  },
+  {
+    "Name": "Kallis juust",
+    "Kcal": 400,
+    "Protein": 22,
+    "Carbs": 1.5,
+    "Fat": 30,
+    "Fiber": 0,
+    "Sugar": 0.5,
+    "Salt": 1.4
+  },
+  {
+    "Name": "Pannivorstid (Maks\u0026Moorits)",
+    "Kcal": 286,
+    "Protein": 17,
+    "Carbs": 2.7,
+    "Fat": 22,
+    "Fiber": 0,
+    "Sugar": 1,
+    "Salt": 1.4
+  },
+  {
+    "Name": "Värskekapsa salat",
+    "Kcal": 102,
+    "Protein": 1.4,
+    "Carbs": 11.8,
+    "Fat": 6.2,
+    "Fiber": 0,
+    "Sugar": 9.8,
+    "Salt": 0.8
+  },
+  {
+    "Name": "��Õllepunnid juustuga",
+    "Kcal": 290,
+    "Protein": 13.4,
+    "Carbs": 5.8,
+    "Fat": 23.7,
+    "Fiber": 0,
+    "Sugar": 0.4,
+    "Salt": 2.9
+  },
+  {
+    "Name": "Makaronid (Molisana)",
+    "Kcal": 391,
+    "Protein": 14,
+    "Carbs": 70,
+    "Fat": 1,
+    "Fiber": 3,
+    "Sugar": 4,
+    "Salt": 1
+  },
+  {
+    "Name": "Küüslaugu leivakesed (COOP)",
+    "Kcal": 338,
+    "Protein": 4.5,
+    "Carbs": 37.1,
+    "Fat": 18.1,
+    "Fiber": 0,
+    "Sugar": 4.1,
+    "Salt": 1.3
+  },
+  {
+    "Name": "Mar. Kurk (sanfood)",
+    "Kcal": 34,
+    "Protein": 0.4,
+    "Carbs": 7.5,
+    "Fat": 0.1,
+    "Fiber": 0,
+    "Sugar": 6.1,
+    "Salt": 1.5
+  },
+  {
+    "Name": "Chocolade (Karl Fazer)",
+    "Kcal": 550,
+    "Protein": 11,
+    "Carbs": 49,
+    "Fat": 33,
+    "Fiber": 0,
+    "Sugar": 48,
+    "Salt": 0.35
+  },
+  {
+    "Name": "Bio hapukapsas (Dimdini)",
+    "Kcal": 30,
+    "Protein": 1.4,
+    "Carbs": 4.2,
+    "Fat": 0.2,
+    "Fiber": 3,
+    "Sugar": 0.4,
+    "Salt": 1.6
+  },
+  {
+    "Name": "K�ülmsuitsutatud Atlandi lõhe (Lidl)",
+    "Kcal": 219,
+    "Protein": 20.7,
+    "Carbs": 0,
+    "Fat": 15,
+    "Fiber": 0,
+    "Sugar": 0,
+    "Salt": 3.3
+  },
+  {
+    "Name": "Tume chocolade Leiger (Kalev)",
+    "Kcal": 547,
+    "Protein": 11,
+    "Carbs": 37,
+    "Fat": 37,
+    "Fiber": 0,
+    "Sugar": 34,
+    "Salt": 0.05
+  },
+  {
+    "Name": "Salmon (Nautica)",
+    "Kcal": 179,
+    "Protein": 20.2,
+    "Carbs": 0.3,
+    "Fat": 10.8,
+    "Fiber": 0,
+    "Sugar": 0.2,
+    "Salt": 3.8
+  },
+  {
+    "Name": "Kartulisalat (Maxima)",
+    "Kcal": 158,
+    "Protein": 5.2,
+    "Carbs": 7.9,
+    "Fat": 11.3,
+    "Fiber": 0,
+    "Sugar": 1.3,
+    "Salt": 1
+  }
+]
