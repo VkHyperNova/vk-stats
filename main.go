@@ -4,12 +4,14 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"math"
 	"os"
 	"regexp"
 	"slices"
 	"strconv"
 	"strings"
 	"time"
+	"unicode/utf8"
 )
 
 /* books */
@@ -142,10 +144,37 @@ var (
 	numberRe = regexp.MustCompile(`-?\d+([.,]\d+)?`)
 )
 
-// yearOf finds a four-digit year in a date string; 0 means unknown.
+// yearOf finds the year in a date string; 0 means unknown.
 func yearOf(date string) int {
+	if year, _, ok := monthOf(date); ok {
+		return year
+	}
+	// no full date, look for a four-digit year
 	y, _ := strconv.Atoi(yearRe.FindString(date))
 	return y
+}
+
+var (
+	ymdRe = regexp.MustCompile(`((?:19|20)\d\d)[-./](\d{1,2})[-./]\d{1,2}`)
+	dmyRe = regexp.MustCompile(`\d{1,2}[-./](\d{1,2})[-./](\d{4}|\d{2})\b`)
+)
+
+// monthOf reads year and month from "2027-01-31", "31.01.2027" or "31.01.27" style dates.
+func monthOf(date string) (year, month int, ok bool) {
+	var y, m string
+	if p := ymdRe.FindStringSubmatch(date); p != nil {
+		y, m = p[1], p[2]
+	} else if p := dmyRe.FindStringSubmatch(date); p != nil {
+		m, y = p[1], p[2]
+	} else {
+		return 0, 0, false
+	}
+	year, _ = strconv.Atoi(y)
+	if len(y) == 2 {
+		year += 2000
+	}
+	month, _ = strconv.Atoi(m)
+	return year, month, month >= 1 && month <= 12
 }
 
 // number reads the first number in a string, so "5,2 km" gives 5.2.
@@ -173,28 +202,22 @@ func hours(s string, plain time.Duration) float64 {
 
 /* statistics */
 
+const kcalLimit = 2200
+
 type YearStats struct {
-	books, pages      int
-	genres, languages map[string]int
+	books, pages int
 
-	fasts                  int
-	fastHours, longestFast float64
-	firstWeight            float64
-	lastWeight             float64
+	fasts     int
+	fastHours float64
 
-	workouts     map[string]int
-	bestWorkouts map[string]float64
+	exercises map[string]float64 // exercise name -> total of all values
 
-	walks                   int
-	km, walkHours, calories float64
+	walks int
+	km    float64
 
-	quotes, onPaper int
+	quotes int
 
-	income, expenses float64
-
-	foodDays              map[string]bool
-	kcal, protein         float64
-	carbs, fat            float64
+	dayKcal               map[string]float64 // date -> kcal eaten that day
 	unknownFoodLogEntries int
 }
 
@@ -203,11 +226,8 @@ type Stats map[int]*YearStats
 func (s Stats) year(y int) *YearStats {
 	if s[y] == nil {
 		s[y] = &YearStats{
-			genres:       map[string]int{},
-			languages:    map[string]int{},
-			workouts:     map[string]int{},
-			bestWorkouts: map[string]float64{},
-			foodDays:     map[string]bool{},
+			exercises: map[string]float64{},
+			dayKcal:   map[string]float64{},
 		}
 	}
 	return s[y]
@@ -218,28 +238,15 @@ func (s Stats) addBooks(books []Book) {
 		y := s.year(yearOf(b.Date))
 		y.books++
 		y.pages += int(number(b.Pages))
-		if b.Genre != "" {
-			y.genres[b.Genre]++
-		}
-		if b.Language != "" {
-			y.languages[b.Language]++
-		}
 	}
 }
 
 func (s Stats) addFasts(fasts []Fast) {
 	for _, f := range fasts {
 		y := s.year(yearOf(f.START))
-		h := hours(f.DURATION, time.Hour)
 		y.fasts++
-		y.fastHours += h
-		y.longestFast = max(y.longestFast, h)
-		if w := number(f.WEIGHT); w > 0 {
-			if y.firstWeight == 0 {
-				y.firstWeight = w
-			}
-			y.lastWeight = w
-		}
+		// a plain number such as "3" means days
+		y.fastHours += hours(f.DURATION, 24*time.Hour)
 	}
 }
 
@@ -249,11 +256,9 @@ func (s Stats) addTraining(items []TrainingItem) {
 		if t.Date.IsZero() {
 			year = 0
 		}
-		y := s.year(year)
-		if y.workouts[t.Name] == 0 || t.Value > y.bestWorkouts[t.Name] {
-			y.bestWorkouts[t.Name] = t.Value
-		}
-		y.workouts[t.Name]++
+		// "Pushups" and "pushups " are the same exercise
+		name := strings.ToLower(strings.TrimSpace(t.Name))
+		s.year(year).exercises[name] += t.Value
 	}
 }
 
@@ -262,33 +267,16 @@ func (s Stats) addWalks(walks []Walk) {
 		y := s.year(yearOf(w.Date))
 		y.walks++
 		y.km += number(w.Distance)
-		y.walkHours += hours(w.Duration, time.Minute)
-		y.calories += number(w.Calories)
 	}
 }
 
 func (s Stats) addQuotes(quotes []Quote) {
 	for _, q := range quotes {
-		y := s.year(yearOf(q.DATE))
-		y.quotes++
-		if q.WRITTEN_ON_PAPER {
-			y.onPaper++
-		}
+		s.year(yearOf(q.DATE)).quotes++
 	}
 }
 
-func (s Stats) addFinance(items []FinanceItem) {
-	for _, f := range items {
-		y := s.year(yearOf(f.DATE))
-		if f.VALUE >= 0 {
-			y.income += f.VALUE
-		} else {
-			y.expenses -= f.VALUE
-		}
-	}
-}
-
-// addFood assumes the nutrition values in Food are per 100 g.
+// addFood assumes the Kcal value in Food is per 100 g.
 func (s Stats) addFood(foods []Food, logs []Log) {
 	byName := map[string]Food{}
 	for _, f := range foods {
@@ -305,13 +293,24 @@ func (s Stats) addFood(foods []Food, logs []Log) {
 			y.unknownFoodLogEntries++
 			continue
 		}
-		factor := l.Grams / 100
-		y.foodDays[l.Time.Format(time.DateOnly)] = true
-		y.kcal += f.Kcal * factor
-		y.protein += f.Protein * factor
-		y.carbs += f.Carbs * factor
-		y.fat += f.Fat * factor
+		y.dayKcal[l.Time.Format(time.DateOnly)] += f.Kcal * l.Grams / 100
 	}
+}
+
+// monthBalance adds up all finance values dated in the same month as now.
+// skipped counts entries whose date could not be read.
+func monthBalance(items []FinanceItem, now time.Time) (balance float64, skipped int) {
+	for _, f := range items {
+		year, month, ok := monthOf(f.DATE)
+		if !ok {
+			skipped++
+			continue
+		}
+		if year == now.Year() && month == int(now.Month()) {
+			balance += f.VALUE
+		}
+	}
+	return balance, skipped
 }
 
 /* printing */
@@ -325,22 +324,32 @@ func sortedKeys[K interface{ ~int | ~string }, V any](m map[K]V) []K {
 	return keys
 }
 
-// top returns the most common key; ties go to the alphabetically first.
-func top(m map[string]int) string {
-	best := "-"
-	for _, k := range sortedKeys(m) {
-		if m[k] > m[best] {
-			best = k
-		}
+// amount prints a number without needless decimals: 150, 2.5
+func amount(v float64) string {
+	return strconv.FormatFloat(math.Round(v*100)/100, 'f', -1, 64)
+}
+
+// printTable draws a two-column table that is as wide as its content.
+func printTable(title string, rows [][2]string) {
+	left, right := 0, 0
+	for _, r := range rows {
+		left = max(left, utf8.RuneCountInString(r[0]))
+		right = max(right, utf8.RuneCountInString(r[1]))
 	}
-	return best
+	// widen the value column if the title is longer than the table
+	right = max(right, utf8.RuneCountInString(title)-left-3)
+
+	l, r := strings.Repeat("─", left+2), strings.Repeat("─", right+2)
+	fmt.Printf("\n┌%s─%s┐\n", l, r)
+	fmt.Printf("│ %-*s │\n", left+right+3, title)
+	fmt.Printf("├%s┬%s┤\n", l, r)
+	for _, row := range rows {
+		fmt.Printf("│ %-*s │ %*s │\n", left, row[0], right, row[1])
+	}
+	fmt.Printf("└%s┴%s┘\n", l, r)
 }
 
-func row(label, format string, args ...any) {
-	fmt.Printf("  %-10s "+format+"\n", append([]any{label}, args...)...)
-}
-
-func (s Stats) Print() {
+func (s Stats) Print(foodCount int) {
 	if len(s) == 0 {
 		fmt.Println("No data yet.")
 		return
@@ -351,42 +360,38 @@ func (s Stats) Print() {
 		if year == 0 {
 			title = "Unknown year"
 		}
-		fmt.Printf("\n══════════ %s ══════════\n", title)
 
-		if y.books > 0 {
-			row("Books", "%d read, %d pages", y.books, y.pages)
-			row("", "top genre: %s, top language: %s", top(y.genres), top(y.languages))
-		}
-		if y.fasts > 0 {
-			row("Fasting", "%d fasts, %.1f h total", y.fasts, y.fastHours)
-			row("", "average %.1f h, longest %.1f h", y.fastHours/float64(y.fasts), y.longestFast)
-		}
-		if y.lastWeight > 0 {
-			row("Weight", "%.1f → %.1f (%+.1f)", y.firstWeight, y.lastWeight, y.lastWeight-y.firstWeight)
-		}
-		for i, name := range sortedKeys(y.workouts) {
-			label := ""
-			if i == 0 {
-				label = "Training"
+		under, over := 0, 0
+		for _, kcal := range y.dayKcal {
+			if math.Round(kcal) <= kcalLimit {
+				under++
+			} else {
+				over++
 			}
-			row(label, "%s: %d times, best %g", name, y.workouts[name], y.bestWorkouts[name])
 		}
-		if y.walks > 0 {
-			row("Walking", "%d walks, %.1f km, %.1f h, %.0f kcal", y.walks, y.km, y.walkHours, y.calories)
+
+		rows := [][2]string{
+			{"Books read", strconv.Itoa(y.books)},
+			{"Pages read", strconv.Itoa(y.pages)},
+			{"Fasts", strconv.Itoa(y.fasts)},
+			{"Days fasted", amount(y.fastHours / 24)},
 		}
-		if y.quotes > 0 {
-			row("Quotes", "%d saved, %d written on paper", y.quotes, y.onPaper)
+		for _, name := range sortedKeys(y.exercises) {
+			rows = append(rows, [2]string{"Total " + name, amount(y.exercises[name])})
 		}
-		if y.income > 0 || y.expenses > 0 {
-			row("Finance", "in %.2f, out %.2f, net %+.2f", y.income, y.expenses, y.income-y.expenses)
-		}
-		if days := float64(len(y.foodDays)); days > 0 {
-			row("Food", "%.0f days logged, %.0f kcal per day", days, y.kcal/days)
-			row("", "per day: protein %.0f g, carbs %.0f g, fat %.0f g", y.protein/days, y.carbs/days, y.fat/days)
-		}
+		rows = append(rows, [][2]string{
+			{"Walks", strconv.Itoa(y.walks)},
+			{"Km walked", fmt.Sprintf("%.1f", y.km)},
+			{"Quotes written", strconv.Itoa(y.quotes)},
+			{"Foods in database (all years)", strconv.Itoa(foodCount)},
+			{fmt.Sprintf("Days at %d kcal or under", kcalLimit), strconv.Itoa(under)},
+			{fmt.Sprintf("Days over %d kcal", kcalLimit), strconv.Itoa(over)},
+		}...)
 		if y.unknownFoodLogEntries > 0 {
-			row("", "%d log entries with unknown food, skipped", y.unknownFoodLogEntries)
+			rows = append(rows, [2]string{"Log entries with unknown food", strconv.Itoa(y.unknownFoodLogEntries)})
 		}
+
+		printTable(title, rows)
 	}
 }
 
@@ -414,7 +419,7 @@ func main() {
 		{"DATABASES/QUOTES/quotes.json", &quotes},
 		{"DATABASES/FINANCE/finance.json", &finance},
 		{"DATABASES/FOOD/foods.json", &foods},
-		{"DATABASES/FOOD/foods.json", &logs},
+		{"DATABASES/FOOD/logs.json", &logs},
 	}
 
 	for _, f := range files {
@@ -430,7 +435,13 @@ func main() {
 	stats.addTraining(training.Training)
 	stats.addWalks(walks.Walks)
 	stats.addQuotes(quotes.QUOTES)
-	stats.addFinance(finance.Finance)
 	stats.addFood(foods, logs)
-	stats.Print()
+	stats.Print(len(foods))
+
+	now := time.Now()
+	balance, skipped := monthBalance(finance.Finance, now)
+	if skipped > 0 {
+		fmt.Printf("\n%d finance entries have an unreadable date and were skipped\n", skipped)
+	}
+	fmt.Printf("\nMoney balance for %s %d: %+.2f\n", now.Month(), now.Year(), balance)
 }
